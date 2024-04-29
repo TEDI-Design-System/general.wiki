@@ -15,10 +15,11 @@ TEDI contains two sets of components: community and TEDI (we call them TEDI-READ
 
 ## References
 
-* Repo
-* NPM
-* Github pages
-* Slack
+* Repository: https://github.com/TEHIK-EE/tedi-design-system
+* NPM: https://www.npmjs.com/package/@tehik-ee/tedi-design-system
+* Storybook: https://tehik-ee.github.io/tedi-design-system/ (branch based test environment)
+* Documentation: https://zeroheight.com/1ee8444b7/p/231068-color-variables
+* Slack: https://tehikustiilijuhis.slack.com/
 
 ## Development
 
