@@ -5,7 +5,7 @@ Disainisüsteemi kandev idee on ära lahendada kõik kõige universaalsemad ja r
 ## Usage
 `npm i @tehik-ee/tedi-design-system`
 
-## Migration from old Disainipease component lib to TEDI
+## Migration from old Disainipesa component lib to TEDI
 1. Removem old dependency from package.json: **@tehik/react-components**
 2. Installi TEDI komponent lib
 `npm i @tehik-ee/tedi-design-system`
