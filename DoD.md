@@ -1,0 +1,1 @@
+Community components and TEDI-READY have different DoD checklist.
