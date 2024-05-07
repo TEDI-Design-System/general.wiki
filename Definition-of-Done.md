@@ -1,6 +1,6 @@
-# TEDI-READY
+## TEDI-READY
 
-## Design
+### Design
 1. Komponendil on Dark Theme olemas (TBD)
 2. Komponent on läbinud esialgse WCAG testi Figmas
 3. Komponent on responsive
@@ -9,7 +9,7 @@
 6. Disain on viidud vastavaks arendatud komponendiga
 7. Komponent on testitud disaineri(te) peal
 
-## Development
+### Development
 1. Komponent on arendatud kasutades parimaid praktikaid ja projekti konventsioone
 2. Komponendile on loodud Storybooki definitsioonid
 3. Komponendi API on arendaja jaoks dokumenteeritud
@@ -46,6 +46,6 @@
 8. Komponendi WCAG juhised on dokumenteeritud Zeroheightis
 
 
-# Community Components
+## Community Components
 
 TBD
