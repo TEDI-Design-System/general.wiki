@@ -1,9 +1,10 @@
-Enne committi tuleb teha kõikidest commititavatest failidest diff ja diff üle vaadata. Committida ei tohi enda keskkonna spetsiifilisi faile ega muud ebaolulist infot.
-Iga task peab olema omaette feature või fix harus.
-Näiteks: Näiteks github issue puhul Add new component #8 oleks haru
-feat/add-new-compinent-8
-Committmessages tuleb jälgida semantic-release soovitatud standardit: https://github.com/semantic-release/semantic-release?tab=readme-ov-file#commit-message-format, mille aluseks on Angular Conventions: 
-Each commit message consists of a header, a body, and a footer.
+## Committing
+1. Enne committi tuleb teha kõikidest commititavatest failidest diff ja diff üle vaadata. Committida ei tohi enda keskkonna spetsiifilisi faile ega muud ebaolulist infot.
+2. Iga task peab olema omaette feature või fix harus.<br/>
+Näiteks: Näiteks github issue puhul Add new component #8 oleks haru `feat/add-new-compinent-8`
+3. Committmessages tuleb jälgida semantic-release soovitatud standardit: https://github.com/semantic-release/semantic-release?tab=readme-ov-file#commit-message-format, mille aluseks on Angular Conventions <br/><br/>
+
+Each commit message consists of a **header**, a **body**, and a **footer**.
 ```
 <header>
 <BLANK LINE>
