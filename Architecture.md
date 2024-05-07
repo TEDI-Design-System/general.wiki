@@ -1,5 +1,8 @@
 ## Conception
 
+![architecture drawio-2](https://github.com/TEHIK-EE/tedi-design-system/assets/1629750/5018f233-0573-4038-b1d8-069c88a7fae1)
+
+
 TEDI design system is divided in two parts:
 1. Community components
 2. TEDI components (TEDI-READY)
