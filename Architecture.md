@@ -1,6 +1,6 @@
 ## Conception
 
-![architecture drawio-2](https://github.com/TEHIK-EE/tedi-design-system/assets/1629750/5018f233-0573-4038-b1d8-069c88a7fae1)
+![architecture drawio-4](https://github.com/TEHIK-EE/tedi-design-system/assets/1629750/d5b6ddef-c5fe-4d55-be89-9a11b05e2762)
 
 
 TEDI design system is divided in two parts:
