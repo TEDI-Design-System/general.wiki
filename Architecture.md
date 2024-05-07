@@ -7,35 +7,37 @@ TEDI design system is divided in two parts:
 ![concept drawio](https://github.com/TEHIK-EE/tedi-design-system/assets/1629750/6b7fc36d-c854-4313-a0f6-e1655000a658)
 
 Repository structure will be following:
-``
-tedi-design-system/
-├── libs/
-│   ├── react-components/
-│   │   ├── src/
-│   │   │   ├── tedi/
-│   │   │   │   ├── components/
-│   │   │   │   │   ├── Button/
-│   │   │   │   │   │   ├── Button.tsx
-│   │   │   │   │   │   └── Button.stories.tsx
-│   │   │   │   │   └── ...
-│   │   │   │   └── ...
-│   │   │   └── community/
-│   │   │       ├── components/
-│   │   │       │   ├── Card/
-│   │   │       │   │   ├── Card.tsx
-│   │   │       │   │   └── Card.stories.tsx
-│   │   │       │   └── ...
-│   │   │       └── ...
-│   │   └── ...
-│   └── angular-components/
-│       ├── src/
-│       │   ├── ...
-│       │   └── ...
-│       └── ...
-├── nx.json
-├── tsconfig.base.json
-└── package.json
-``
+
+
+```
+tedi-design-system/  
+ ├── libs  
+ │   ├── react-components/  
+ │   │   ├── src/  
+ │   │   │   ├── tedi/  
+ │   │   │   │   ├── components/  
+ │   │   │   │   │   ├── Button/  
+ │   │   │   │   │   │   ├── Button.tsx  
+ │   │   │   │   │   │   └── Button.stories.tsx  
+ │   │   │   │   │   └── ...  
+ │   │   │   │   └── ...  
+ │   │   │   └── community/  
+ │   │   │       ├── components/  
+ │   │   │       │   ├── Card/  
+ │   │   │       │   │   ├── Card.tsx  
+ │   │   │       │   │   └── Card.stories.tsx  
+ │   │   │       │   └── ...  
+ │   │   │       └── ...  
+ │   │   └── ...  
+ │   └── angular-components/  
+ │       ├── src/  
+ │       │   ├── ...  
+ │       │   └── ...  
+ │       └── ...  
+ ├── nx.json  
+ ├── tsconfig.base.json  
+ └── package.json  
+```
 
 ## Community components
 Kõik hetkel Disainipesa komponendid on TEDIs by default community komponendid. See tähendab, et arenduse, kvaliteedi suuna jne eest vastutab contributor. Community komponentide eesmärk on olla tsentraalne repositoorium, kus jagada korduvkasutatavaid komponente (sarnaselt nagu täna Disainipesa on toiminud). Hetkel oleme kokku leppinud, et TEDI meeskond (maintainer) ei kontrolli sisu ega sekku muudmoodi kui ainult:
