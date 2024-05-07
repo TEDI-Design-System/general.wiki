@@ -28,7 +28,7 @@
 12. Komponent on dokumenteertitud Confluencis
 13. Komponendi välised sõltuvused on dokumenteeritud Confluencis
 14. Komponendi committimisel kasutatakse sematilist formaati (semantic-release)
-15. Väliste teekide kasutamisel peavad need vastama [vastavaks tunnistatud litsentsidele](https://github.com/TEHIK-EE/tedi-design-system/wiki/Definition-of-Done/_edit#validated-open-source-component-licences)
+15. Väliste teekide kasutamisel peavad need vastama [vastavaks tunnistatud litsentsidele](https://github.com/TEHIK-EE/tedi-design-system/wiki/Definition-of-Done#validated-open-source-component-licences)
 
 ## Testing
 1. Komponent on manuaalselt WCAG testitud
