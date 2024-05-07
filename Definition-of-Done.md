@@ -1,8 +1,6 @@
-# Definition of Done
+# TEDI-READY
 
-## TEDI-READY
-
-### Design
+## Design
 1. Komponendil on Dark Theme olemas (TBD)
 2. Komponent on läbinud esialgse WCAG testi Figmas
 3. Komponent on responsive
@@ -11,7 +9,7 @@
 6. Disain on viidud vastavaks arendatud komponendiga
 7. Komponent on testitud disaineri(te) peal
 
-### Development
+## Development
 1. Komponent on arendatud kasutades parimaid praktikaid ja projekti konventsioone
 2. Komponendile on loodud Storybooki definitsioonid
 3. Komponendi API on arendaja jaoks dokumenteeritud
@@ -32,7 +30,7 @@
 14. Komponendi committimisel kasutatakse sematilist formaati (semantic-release)
 15. Väliste teekide kasutamisel peavad need vastama [vastavaks tunnistatud litsentsidele](https://wiki.sm.ee/pages/viewpage.action?pageId=230001346)
 
-### Testing
+## Testing
 1. Komponent on manuaalselt WCAG testitud
 2. Komponent on manuaalselt testitud kasutades:
   2.1 Brausereid 
