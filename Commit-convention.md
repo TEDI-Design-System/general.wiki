@@ -4,12 +4,14 @@ Näiteks: Näiteks github issue puhul Add new component #8 oleks haru
 feat/add-new-compinent-8
 Committmessages tuleb jälgida semantic-release soovitatud standardit: https://github.com/semantic-release/semantic-release?tab=readme-ov-file#commit-message-format, mille aluseks on Angular Conventions: 
 Each commit message consists of a header, a body, and a footer.
+```
 <header>
 <BLANK LINE>
 <body>
 <BLANK LINE>
 <footer>
-
+```
+```
 Commit Message Header
 <type>(<scope>): <short summary>
   │       │             │
@@ -19,6 +21,7 @@ Commit Message Header
   │
   └─⫸ Commit Type: build|ci|docs|feat|fix|perf|refactor|test
 The <type> and <summary> fields are mandatory, the (<scope>) field is optional.
+```
 
 Type
 Must be one of the following:
@@ -46,41 +49,39 @@ Explain the motivation for the change in the commit message body. This commit me
 
 Commit Message Footer
 The footer can contain information about breaking changes and deprecations and is also the place to reference GitHub issues, Jira tickets, and other PRs that this commit closes or is related to. For example:
-
+```
 BREAKING CHANGE: <breaking change summary>
 <BLANK LINE>
 <breaking change description + migration instructions>
 <BLANK LINE>
 <BLANK LINE>
 Fixes #<issue number>
+```
 or
+```
 DEPRECATED: <what is deprecated>
 <BLANK LINE>
 <deprecation description + recommended update path>
 <BLANK LINE>
 <BLANK LINE>
 Closes #<pr number>
+```
 Breaking Change section should start with the phrase "BREAKING CHANGE: " followed by a summary of the breaking change, a blank line, and a detailed description of the breaking change that also includes migration instructions.
 Similarly, a Deprecation section should start with "DEPRECATED: " followed by a short description of what is deprecated, a blank line, and a detailed description of the deprecation that also mentions the recommended update path.
 
 Examples:
-Commit message
-Release type
-fix(pencil): stop graphite breaking when too much pressure applied
 
-#123
-Fix Release
-feat(pencil): add 'graphiteWidth' option
+| Commit message  | Release type |
+| --- | --- |
+| fix(pencil): stop graphite breaking when too much pressure applied <br/><br/>#123 | Fix Release |
+| feat(pencil): add 'graphiteWidth' option<br/><br/>#321 | Feature Release |
+| perf(pencil): remove graphiteWidth option<br/><br/>BREAKING CHANGE: The graphiteWidth option has been removed.<br/>The default graphite width of 10mm is always used for performance reasons.<br/><br/>#333 | Breaking Release<br/>(Note that the BREAKING CHANGE:  token must be in the footer of the commit)|
 
-#321
-Feature Release
-perf(pencil): remove graphiteWidth option
 
-BREAKING CHANGE: The graphiteWidth option has been removed.
-The default graphite width of 10mm is always used for performance reasons.
 
-#333	Breaking Release 
-(Note that the BREAKING CHANGE:  token must be in the footer of the commit)
+
+	
+
 
 
 Taski viide käib commit message headerisse. Ilma TASKi viiteta commit messageid olla ei tohi. Kui vajadus midagi teha, mille kohta pole taski, tuleb task luua.
