@@ -1,4 +1,4 @@
-# TEDI-READY
+# TEDI Components
 
 ## Design
 1. Komponendil on Dark Theme olemas (TBD)
