@@ -30,7 +30,7 @@
 14. Komponendi committimisel kasutatakse sematilist formaati (semantic-release)
 15. Väliste teekide kasutamisel peavad need vastama [vastavaks tunnistatud litsentsidele](https://wiki.sm.ee/pages/viewpage.action?pageId=230001346)
 
-## Testing
+### Testing
 1. Komponent on manuaalselt WCAG testitud
 2. Komponent on manuaalselt testitud kasutades:
   2.1 Brausereid 
