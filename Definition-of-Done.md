@@ -44,3 +44,8 @@
 6. iPad
 7. Komponent on testitud erinevatel ekraanisuurustel
 8. Komponendi WCAG juhised on dokumenteeritud Zeroheightis
+
+
+# Community Components
+
+TBD
