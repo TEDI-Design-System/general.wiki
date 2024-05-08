@@ -27,6 +27,7 @@ To get into more detail, please see here: https://github.com/TEHIK-EE/tedi-desig
 
 ### Contributor
 
+0. You should have open issue in Github.
 1. Fork github repo
 2. Make changes and create pull request against origin `rc` branch
 3. If you have contributed to TEDI components, you have to setup github pages to your account to provide test environment URL
@@ -35,6 +36,7 @@ To get into more detail, please see here: https://github.com/TEHIK-EE/tedi-desig
 
 ### Maintainer
 
+0. You should have open issue in Github.
 1. Create new branch
 2. Make changes and create pull request against rc branch
 3. Pull request will be reviewd by other maintainer and will be merged. And feature is ready to use with pre-release version
