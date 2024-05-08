@@ -13,30 +13,32 @@ Repository structure will be following:
 
 
 ```
-tedi-design-system/  
+tedi-design-system/
  ├── libs  
  │   ├── react-components/  
- │   │   ├── src/  
- │   │   │   ├── tedi/  
+ │   │   ├── tedi/  
+ │   │   │   ├── src/  
  │   │   │   │   ├── components/  
  │   │   │   │   │   ├── Button/  
  │   │   │   │   │   │   ├── Button.tsx  
  │   │   │   │   │   │   └── Button.stories.tsx  
  │   │   │   │   │   └── ...  
  │   │   │   │   └── ...  
- │   │   │   └── community/  
- │   │   │       ├── components/  
- │   │   │       │   ├── Card/  
- │   │   │       │   │   ├── Card.tsx  
- │   │   │       │   │   └── Card.stories.tsx  
- │   │   │       │   └── ...  
- │   │   │       └── ...  
+ │   │   │   └── ...  
+ │   │   ├── community/  
+ │   │   │   ├── src/  
+ │   │   │   │   ├── components/  
+ │   │   │   │   │   ├── Card/  
+ │   │   │   │   │   │   ├── Card.tsx  
+ │   │   │   │   │   │   └── Card.stories.tsx  
+ │   │   │   │   │   └── ...  
+ │   │   │   │   └── ...  
  │   │   └── ...  
- │   └── angular-components/  
- │       ├── src/  
- │       │   ├── ...  
- │       │   └── ...  
- │       └── ...  
+ │   ├── angular-components/  
+ │   │   ├── src/  
+ │   │   │   ├── ...  
+ │   │   │   └── ...  
+ │   │   └── ...  
  ├── nx.json  
  ├── tsconfig.base.json  
  └── package.json  
