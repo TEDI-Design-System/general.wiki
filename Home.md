@@ -25,8 +25,20 @@ To get into more detail, please see here: https://github.com/TEHIK-EE/tedi-desig
 
 ## Development
 
-....
+### Contributor
 
-### Branches
+1. Fork github repo
+2. Make changes and create pull request against origin `rc` branch
+3. If you have contributed to TEDI components, you have to setup github pages to your account to provide test environment URL
+  3.1. How: TBD
+4. For community components, pull request will be reviewd by maintainer and will be merged to `rc` branch. And feature is ready to use with pre-release version
 
-### Versioning
+### Maintainer
+
+1. Create new branch
+2. Make changes and create pull request against rc branch
+3. Pull request will be reviewd by other maintainer and will be merged. And feature is ready to use with pre-release version
+
+### Branches and versioning
+
+Gitflow is described here in detail: [Gitflow](https://github.com/TEHIK-EE/tedi-design-system/wiki/Gitflow)
