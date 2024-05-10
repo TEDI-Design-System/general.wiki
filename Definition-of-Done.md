@@ -18,10 +18,10 @@
 5. Linter passes for component
 6. Sonarqube tests pass (TBD if it will be SQ)
 7. The component is initially cross-browser tested in BrowserStack using the following browsers:
-  7.1 Chrome
-  7.2 Safari
-  7.3 Firefox
-  7.4 IE
+   - Chrome
+   - Safari
+   - Firefox
+   - Edge
 8. The component has passed Chromatic
 9. The component has passed design review
 10. The component has passed code review
@@ -37,7 +37,7 @@
    - Chrome
    - Safari
    - Firefox
-   - IE
+   - Edge
 3. Mobile devices
 4. iPhone
 5. Android
