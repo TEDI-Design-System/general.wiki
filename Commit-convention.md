@@ -1,8 +1,8 @@
 ## Committing
 1. Before committing, a diff must be made for all files to be committed, and the diff must be reviewed. Specific environment files or other irrelevant information must not be committed.
 2. Each task must be in its own feature or fix branch.<br/>
-Näiteks: Näiteks github issue puhul Add new component #8 oleks haru `feat/add-new-compinent-8`
-3. Committmessages tuleb jälgida semantic-release soovitatud standardit: https://github.com/semantic-release/semantic-release?tab=readme-ov-file#commit-message-format, mille aluseks on Angular Conventions <br/><br/>
+For example, for a GitHub issue like "Add new component #8," the branch would be `feat/add-new-component-8`.
+3. Commit messages must follow the recommended standard of semantic-release: : https://github.com/semantic-release/semantic-release?tab=readme-ov-file#commit-message-format, based on Angular Conventions <br/><br/>
 
 Each commit message consists of a **header**, a **body**, and a **footer**.
 ```
@@ -85,4 +85,4 @@ Similarly, a Deprecation section should start with "DEPRECATED: " followed by a 
 
 
 
-Taski viide käib commit message headerisse. Ilma TASKi viiteta commit messageid olla ei tohi. Kui vajadus midagi teha, mille kohta pole taski, tuleb task luua.
+The task reference goes into the commit message header. Commit messages without a task reference are not allowed. If there's a need to do something for which there's no task, a task must be created.
