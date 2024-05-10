@@ -14,9 +14,9 @@
 1. The component is developed using best practices and conventions
 2. Storybook definitions are created for the component
 3. The component's API is documented for the developer
-4. The components has unit-tests
+4. The component has unit-tests
 5. Linter passes for component
-6. Sonarqube tests pass (TBD if it will be SQ)
+6. SonarQube tests pass (TBD if it will be SQ)
 7. The component is initially cross-browser tested in BrowserStack using the following browsers:
    - Chrome
    - Safari
