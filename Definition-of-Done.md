@@ -3,7 +3,7 @@
 
 ## Design
 1. Component has dark theme (TBD)
-2. Component is passed initial WCAG test in Figma
+2. Component has passed initial WCAG test in Figma
 3. Component is responsive/adaptive
 4. Pre-analysis of the component is documented in Confluence
 5. The design part of the component is documented in Zeroheight
