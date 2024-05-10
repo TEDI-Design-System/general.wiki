@@ -39,11 +39,14 @@
    - Firefox
    - Edge
 3. Mobile devices
-4. iPhone
-5. Android
-6. iPad
+   - iPhone
+   - Android
+   - iPad
 7. The component is tested on different screen sizes
 8. WCAG guidelines for the component are documented in ZeroHeight
+
+## Misc
+1. Components Storybook has been linked to Figma component
 
 
 # Community Components
