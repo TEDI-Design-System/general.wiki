@@ -1,6 +1,6 @@
 ## Committing
-1. Enne committi tuleb teha kõikidest commititavatest failidest diff ja diff üle vaadata. Committida ei tohi enda keskkonna spetsiifilisi faile ega muud ebaolulist infot.
-2. Iga task peab olema omaette feature või fix harus.<br/>
+1. Before committing, a diff must be made for all files to be committed, and the diff must be reviewed. Specific environment files or other irrelevant information must not be committed.
+2. Each task must be in its own feature or fix branch.<br/>
 Näiteks: Näiteks github issue puhul Add new component #8 oleks haru `feat/add-new-compinent-8`
 3. Committmessages tuleb jälgida semantic-release soovitatud standardit: https://github.com/semantic-release/semantic-release?tab=readme-ov-file#commit-message-format, mille aluseks on Angular Conventions <br/><br/>
 
