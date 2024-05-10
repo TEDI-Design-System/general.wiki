@@ -34,11 +34,10 @@
 ## Testing
 1. The component has been manually WCAG tested
 2. The component has been manually tested with:
-  2.1 Browsers 
-  2.2 Chrome
-  2.3 Safari
-  2.4 Firefox
-  2.5 IE
+  2.1 Chrome
+  2.2 Safari
+  2.3 Firefox
+  2.4 IE
 3. Mobile devices
 4. iPhone
 5. Android
