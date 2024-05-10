@@ -17,10 +17,10 @@ Each new feature should reside in its own branch. But, instead of branching off 
 All feature branches have test environment at [GitHub pages](https://tehik-ee.github.io/tedi-design-system/), so developers can test before release. For TEDI-READY components it is mandatory.
 
 ### Creating a feature branch
-`
+```
 git checkout rc
 git checkout -b feat/123-some-new-component
-`
+```
 
 ## Hotfix branches
 Maintenance or `hotfix` branches are used to quickly patch production releases. Hotfix branches are a lot like feature branches except they're based on `main` instead of `rc`. This is the only branch that should fork directly off of main. As soon as the fix is complete, it should be merged into main (and the current release branch), and main will get tagged by semantic-versioning.
