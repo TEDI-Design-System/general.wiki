@@ -2,13 +2,28 @@
 [DRAFT]
 
 ## Design
-1. Component has dark theme (TBD)
-2. Component has passed initial WCAG test in Figma
-3. Component is responsive/adaptive
-4. Pre-analysis of the component is documented in Confluence
-5. The design part of the component is documented in ZeroHeight
-6. The design is aligned with the developed component
-7. The component is tested on designer(s)
+1. Component is designed using best practices
+   - Component relies on TEDI variables and styles _(shadows, typography)_
+   - Semantic variables are created and used _(new semantic variables are using base-variables)_
+   - Different component variants are created according to the needs
+   - Component is tested with short and long texts 
+   - Component is tested in small and large device
+   - Component is technically up to date according to new Figma features
+   - Component has an informative badge if it's based on Veera
+   - Component has an informative badge if it's variables are allowed to be changed manually
+   - Component has an instruction section if there's something design specific other designers should know
+2. Component has dark theme (TBD)
+3. Component has passed initial WCAG test in Figma
+4. Component is responsive or adaptive
+5. Pre-analysis of the component is documented in Confluence
+6. The component is tested on designer(s) _(Design review to design)_
+7. The design part of the component is documented in ZeroHeight with examples from Figma
+8. The design is aligned with the developed component _(Design Review to developed component)_
+9. Component is cross-linked
+   - Figma link is added to Zeroheight
+   - Zeroheight link is added to Figma
+   - Storybook link is added to Figma
+10. Component update is published to Figma libraries
 
 ## Development
 1. The component is developed using best practices and conventions
