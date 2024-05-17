@@ -3,7 +3,7 @@
 
 ## Design
 1. Component is designed using best practices
-   - Component relies on TEDI variables and styles _(shadows, typography)_
+   - Component relies on TEDI variables _(spacing, padding, colors, sizes etc)_ and styles _(shadows, typography)_
    - Semantic variables are created and used _(new semantic variables are using base-variables)_
    - Different component variants are created according to the needs
    - Component is tested with short and long texts 
