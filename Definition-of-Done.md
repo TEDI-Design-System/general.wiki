@@ -18,12 +18,14 @@
 5. Pre-analysis of the component is documented in Confluence
 6. The component is tested on designer(s) _(Design review to design)_
 7. The design part of the component is documented in ZeroHeight with examples from Figma
-8. The design is aligned with the developed component _(Design Review to developed component)_
-9. Component is cross-linked
+8. Component is cross-linked
    - Figma link is added to Zeroheight
    - Zeroheight link is added to Figma
    - Storybook link is added to Figma
-10. Component update is published to Figma libraries
+9. Component update is published to Figma libraries
+10. The design is aligned with the developed component _(Design Review to developed component)_
+    - If so then mark Figma component parameter `Developed: No` to `Developed: Yes`
+    - Publish component update to Figma libraries
 
 ## Development
 1. The component is developed using best practices and conventions
