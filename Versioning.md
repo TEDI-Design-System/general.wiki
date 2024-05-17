@@ -1,1 +1,1 @@
-TBD
+TBD (loogika kirja panna, mitu heakskiitu issue peab saama et see töösse läheks? Loogika: vote-imine vajalik uute komponentide ja olemasolevate täiendamise puhul mitte bugi paranduste puhul)
