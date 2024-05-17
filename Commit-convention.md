@@ -1,7 +1,7 @@
 ## Committing
 1. Before committing, a diff must be made for all files to be committed, and the diff must be reviewed. Specific environment files or other irrelevant information must not be committed.
 2. Each task must be in its own feature or fix branch.<br/>
-For example, for a GitHub issue like "Add new component #8," the branch would be `feat/add-new-component-8`.
+For example, for a GitHub issue like "Add new component #8," the branch would be `feat/add-new-component-8`. See more about branch naming below.
 3. Commit messages must follow the recommended standard of semantic-release: : https://github.com/semantic-release/semantic-release?tab=readme-ov-file#commit-message-format, based on Angular Conventions <br/><br/>
 
 Each commit message consists of a **header**, a **body**, and a **footer**.
@@ -23,6 +23,19 @@ Each commit message consists of a **header**, a **body**, and a **footer**.
   └─⫸ Commit Type: build|ci|docs|feat|fix|perf|refactor|test
 The <type> and <summary> fields are mandatory, the (<scope>) field is optional.
 ```
+
+### Branch name
+* Branch name must consist: branch type, issue name and number. 
+* Branch names must match in development and Figma _(before the development process starts branch must be done, reviewed and merged in Figma)_ 
+* Branch types:
+  - **feat** - new features
+  - **bug** - bug fixes for existing components and code
+  - **hotfix** - urgent bug fixes for existing components and code released as quickly as possible.
+* Examples:
+  - For a GitHub issue like "Add new component #8" the branch would be `feat/add-new-component-8`
+  - For a GitHub issue/bug like "Mobile tabs alignment #10" the branch would be `bug/mobile-tabs-alignment-10`
+
+![Branch names](https://github.com/TEHIK-EE/tedi-design-system/assets/168632526/ed12a8e0-479a-40b9-93c7-419c6b751785)
 
 ### Type
 Must be one of the following:
