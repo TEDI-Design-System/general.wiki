@@ -1,3 +1,7 @@
+## TEDI vs Disainipesa
+Disainipesa is discontinued and it is moved completely inside TEDI community components. Basically TEDI community development will be as same as it was in Disainipesa and react-components lib.
+TEDI components part is new and will follow TEDI management rules. Please see here for more information: [Architecture](https://github.com/TEHIK-EE/tedi-design-system/wiki/Architecture)
+
 ## Project migration
 Project, that uses old react-components lib you need to follow these steps:
 1. Remove old dependency from package.json: @tehik/react-components
