@@ -28,14 +28,18 @@ To get into more detail, please see here: https://github.com/TEHIK-EE/tedi-desig
 ### Contributor
 
 0. You should have open issue in Github.
-1. Fork github repo
-2. Make changes and create pull request against origin `rc` branch
-3. If you have contributed to TEDI components, you have to deploy your component in test environment (Github Pages)    
+1. Fork github repository
    - Under your forked repository go to Settings -> Pages
    - Under section "Build and deployment" set "Source" field to "Github Actions".
    - Under Actions tab enable actions.
-   - On the side panel select workflow "Continious Deployment" and click "Run workflow" on the right side of the opened panel.
-   - In a moment workflow should appear in the panel and start running (it might be queued). Click on the item to open the progress graph
+
+2. Make changes and create pull request against origin `rc` branch
+3. If you have contributed to TEDI components, you have to deploy your component in test environment (Github Pages)
+   - Deployment to github pages is done with a Github Actions workflow "Continious Deployment"
+   - If Actions have been enabled before commits, then automatic deployment to Github pages should have run.
+   - If Actions are enabled after the fact, manual run of workflow is needed.
+     - On the side panel select workflow "Continious Deployment" and click "Run workflow" on the right side of the opened panel.
+   - Click on the "Continious Deployment" item in the middle of the main panel to open the progress graph
    - Last step of the process is "Deploy". Once that step is done, github pages link will appear under its name.
    - Copy and paste that link to the pull request, so that reviewer can review the effects of your contribution.
 4. For community components, pull request will be reviewed by maintainer and will be merged to `rc` branch. And feature is ready to use with pre-release version
