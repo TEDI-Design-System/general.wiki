@@ -27,6 +27,8 @@
     - If so then mark Figma component parameter `Developed: No` to `Developed: Yes`
     - Publish component update to Figma libraries
 
+Figma: https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(draft)?m=auto
+
 ## Development
 1. The component is developed using best practices and conventions
 2. Storybook definitions are created for the component
