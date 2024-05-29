@@ -33,6 +33,8 @@ To get into more detail, please see here: https://github.com/TEHIK-EE/tedi-desig
    - Under your forked repository go to Settings -> Pages
    - Under section "Build and deployment" set "Source" field to "Github Actions".
    - Under Actions tab enable actions.
+   - Under Environments create new environment named "github-pages".
+     - Make sure that under "Deployment branches and tags" select option "No restriction" is selected.
 
 2. Make changes and create pull request against origin `rc` branch
 3. If you have contributed to TEDI components, you have to deploy your component in test environment (Github Pages)
