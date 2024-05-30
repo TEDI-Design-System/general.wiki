@@ -1,4 +1,4 @@
-1. TEDI (**TE**HIK **D**es**i**gn System) is open source design system used in TEHIK. Its goal is to provide toolkit and building blocks for TEHIK partners, designers, developers, product owners etc. It follows [VEERA](https://veera.eesti.ee) guidelines. It provides specific components for designers, implements React components for developers. As a result, provided solution saves development time.
+TEDI (**TE**HIK **D**es**i**gn System) is open source design system used in TEHIK. Its goal is to provide toolkit and building blocks for TEHIK partners, designers, developers, product owners etc. It follows [VEERA](https://veera.eesti.ee) guidelines. It provides specific components for designers, implements React components for developers. As a result, provided solution saves development time.
 
 TEDI contains two sets of components: community and TEDI (we call them TEDI-READY). Community set is driven by community and resolves special use-cases and TEDI set gives stability and quality therefore implements more basic components.
 
