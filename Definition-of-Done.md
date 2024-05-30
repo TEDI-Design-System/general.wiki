@@ -26,6 +26,7 @@
 10. The design is aligned with the developed component _(Design Review to developed component)_
     - If so then mark Figma component parameter `Developed: No` to `Developed: Yes`
     - Publish component update to Figma libraries
+11. If the component replaces the Community component then add 'Deprecated' badge to the Community component _(TBD if Community component will be removed from Figma after x time if there's no big visual differences)_
 
 Figma: https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(draft)?m=auto
 
