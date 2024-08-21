@@ -1,5 +1,4 @@
 # TEDI Components
-[DRAFT]
 
 ## Design
 1. Component is designed using best practices
