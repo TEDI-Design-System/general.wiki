@@ -12,7 +12,7 @@
    - Component has an informative badge if it's based on Veera
    - Component has an informative badge if it's variables are allowed to be changed manually
    - Component has an instruction section if there's something design specific other designers should know
-2. Component has dark theme (TBD)
+2. Component has dark theme
 3. Component has passed initial WCAG test in Figma
 4. Component is responsive or adaptive
 5. Pre-analysis of the component is documented in Confluence
@@ -64,14 +64,6 @@ Figma: https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(d
    - iPad
 7. The component is tested on different screen sizes
 8. WCAG guidelines for the component are documented in ZeroHeight
-
-## Misc
-1. Components Storybook has been linked to Figma component
-
-
-# Community Components
-
-TBD
 
 
 # Validated open source component licences
