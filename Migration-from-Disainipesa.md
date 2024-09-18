@@ -19,7 +19,7 @@ TEDI team continuously adds new components. Majority of them will be converted f
 
 ## Migrating from Community to TEDI colors
 
-| Brand/Base Colors |             | Neutrals        |             | Alphas           |             |
+| **Brand/Base Colors** |             | **Neutrals**       |             | **Alphas**           |             |
 |-------------------|-------------|-----------------|-------------|------------------|-------------|
 | TEDI              | Community   | TEDI            | Community   | TEDI             | Community   |
 | primary-800 <br/> `#003662` | -           | neutral-50 <br/> `#FFF` | white <br/> `#FFF` | alpha-white-80 <br/> `rgba(255 255 255 / 0.8)` | -           |
