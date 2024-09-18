@@ -19,6 +19,9 @@ TEDI team continuously adds new components. Majority of them will be converted f
 
 ## Migrating from Community to TEDI colors
 
+[Figma color map](https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/%E2%9D%97TEDI-READY%E2%9D%97(follow-the-badges-in-header-to-see-which-components-are-ready-(designed%2Fdeveloped))?node-id=5720-128873&node-type=canvas&t=dOtBwJ8EcPKFsmZM-0)
+
+
 | **Brand/Base Colors** |             | **Neutrals**       |             | **Alphas**           |             |
 |-------------------|-------------|-----------------|-------------|------------------|-------------|
 | TEDI              | Community   | TEDI            | Community   | TEDI             | Community   |
