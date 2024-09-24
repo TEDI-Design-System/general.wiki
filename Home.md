@@ -19,9 +19,9 @@ To get into more detail, please see here: https://github.com/TEHIK-EE/tedi-desig
 
 * Repository: https://github.com/TEHIK-EE/tedi-design-system
 * NPM: https://www.npmjs.com/package/@tehik-ee/tedi-design-system
-* Storybook: https://tehik-ee.github.io/tedi-design-system/ (branch based test environment)
+* Storybook: https://github.tehik.ee/tedi-design-system/ (branch based test environment)
 * Figma: https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(draft)?m=auto
-* Documentation: https://zeroheight.com/1ee8444b7/p/231068-color-variables
+* Documentation: https://tedi.tehik.ee/1ee8444b7/p/33df89-sissejuhatus
 * Slack: https://tehikustiilijuhis.slack.com/
 
 ## Development
