@@ -14,6 +14,7 @@ Project, that uses old react-components lib you need to follow these steps:
 1. When adding new features to your project, first thing is to see Storybook if TEDI provides required component. If yes, then you should use it. TEDI components in storybook is located under TEDI-READY section. https://tehik-ee.github.io/tedi-design-system/main
 2. If TEDI doesn't provide component, then developer should see if the community provides it. Community components are located in Storybook under COMMUNITY Section.
 3. If nether sections doesn't have required component, then you can always as in Slack and probably have to create the component on your own.
+4. If there is both Community and TEDI-Ready component with the same name, you should look for Deprecated badge on Community component and a reference for TEDI-Ready component.
 
 TEDI team continuously adds new components. Majority of them will be converted from community components. You should refactor your project to reflect latest changes in the component lib.
 
