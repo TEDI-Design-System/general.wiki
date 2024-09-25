@@ -49,7 +49,7 @@ TEDI team continuously adds new components. Majority of them will be converted f
 | green-400 <br/> `#83B698` | -           |                  |              |                    |           |
 | green-300 <br/> `#ACCFBA` | -           |                  |              |                    |           |
 | green-200 <br/> `#D6E7DD` | -           |                  |              |                    |           |
-| green-100 <br/> `#EAF3EE` | positive-highlight <br/> `#EAF3EE` |                  |              |                    |           |
+| green-100 <br/> `#EAF3EE` | positive-highlight <br/> `#ECF4EF` -> `#EAF3EE` |                  |              |                    |           |
 | yellow-800 <br/> `#664807` | warning-active <br/> `#664807` |                  |              |                    |           |
 | yellow-700 <br/> `#94690D` | warning-main <br/> `#8C630A` -> `#94690D` |                  |              |                    |           |
 | yellow-600 <br/> `#BA830D` | -           |                  |              |                    |           |
@@ -65,4 +65,4 @@ TEDI team continuously adds new components. Majority of them will be converted f
 | red-400 <br/> `#E78B8B` | -           |                  |              |                    |           |
 | red-300 <br/> `#EFB2B2` | -           |                  |              |                    |           |
 | red-200 <br/> `#F7D8D8` | -           |                  |              |                    |           |
-| red-100 <br/> `#FBECEC` | important-highlight <br/> `#FBECEC` |                  |              |                    |           |
+| red-100 <br/> `#FBECEC` | important-highlight <br/> `#FCEEEE` -> `#FBECEC` |                  |              |                    |           |
