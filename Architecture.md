@@ -16,23 +16,20 @@ Repository structure will be following:
 tedi-design-system/
  ├── libs  
  │   ├── react-components/  
- │   │   ├── tedi/  
- │   │   │   ├── src/  
+ │   │   ├── src/  
+ │   │   │   ├── tedi/  
  │   │   │   │   ├── components/  
  │   │   │   │   │   ├── Button/  
  │   │   │   │   │   │   ├── Button.tsx  
  │   │   │   │   │   │   └── Button.stories.tsx  
  │   │   │   │   │   └── ...  
- │   │   │   │   └── ...  
- │   │   │   └── ...  
- │   │   ├── community/  
- │   │   │   ├── src/  
+ │   │   │   └── community/  
  │   │   │   │   ├── components/  
  │   │   │   │   │   ├── Card/  
  │   │   │   │   │   │   ├── Card.tsx  
  │   │   │   │   │   │   └── Card.stories.tsx  
  │   │   │   │   │   └── ...  
- │   │   │   │   └── ...  
+ │   │   │   └── ...  
  │   │   └── ...  
  │   ├── angular-components/  
  │   │   ├── src/  
@@ -41,7 +38,7 @@ tedi-design-system/
  │   │   └── ...  
  ├── nx.json  
  ├── tsconfig.base.json  
- └── package.json  
+ └── package.json
 ```
 
 ## Community components
