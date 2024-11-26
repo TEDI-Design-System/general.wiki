@@ -31,24 +31,25 @@ Figma: https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(d
 
 ## Development
 1. The component is developed using best practices and conventions
-2. Storybook definitions are created for the component
-3. The component's API is documented for the developer
-4. The component has unit-tests
-5. Linter passes for component
-6. SonarQube tests pass (TBD if it will be SQ)
-7. The component is initially cross-browser tested in BrowserStack using the following browsers:
+2. The component should follow BEM guidelines
+3. Storybook definitions are created for the component
+4. The component's API is documented for the developer
+5. The component has unit-tests
+6. Linter passes for component
+7. SonarQube tests pass (TBD if it will be SQ)
+8. The component is initially cross-browser tested in BrowserStack using the following browsers:
    - Chrome
    - Safari
    - Firefox
    - Edge
-8. The component has passed Chromatic
-9. The component has passed design review
-10. The component has passed code review
-11. Development guidelines for the component are documented in ZeroHeight
-12. The component is documented in Confluence
-13. External dependencies of the component are documented in Confluence
-14. Semantic format is used for committing the component (semantic-release)
-15. When using external libraries, they must comply with the [validated open source licenses](https://github.com/TEHIK-EE/tedi-design-system/wiki/Definition-of-Done#validated-open-source-component-licences)
+9. The component has passed Chromatic
+10. The component has passed design review
+11. The component has passed code review
+12. Development guidelines for the component are documented in ZeroHeight
+13. The component is documented in Confluence
+14. External dependencies of the component are documented in Confluence
+15. Semantic format is used for committing the component (semantic-release)
+16. When using external libraries, they must comply with the [validated open source licenses](https://github.com/TEHIK-EE/tedi-design-system/wiki/Definition-of-Done#validated-open-source-component-licences)
 
 ## Testing
 1. The component has been manually WCAG tested
