@@ -42,7 +42,7 @@ tedi-design-system/
 ```
 
 ## Community components
-All current components in Disainipesa are by default community components in TEDI. This means that responsibility for development, quality direction, etc., lies with the contributor. The goal of community components is to serve as a central repository for sharing reusable components (similar to how Disainipesa operates today). Currently, we have agreed that the TEDI team (maintainer) does not control the content or intervene except in the following ways:
+In Storybook, under Community section are located community components. This means that responsibility for development, quality direction, etc., lies with the contributor. The goal of community components is to serve as a central repository for sharing reusable components. Currently, we have agreed that the TEDI team (maintainer) does not control the content or intervene except in the following ways:
 One of the code reviewers by default is also a developer from the TEDI team. However, only one developer is still mandatory as the reviewer for PRs, and waiting for acceptance from a TEDI team developer is not obligatory. The aim as a maintainer is to stay informed about what's happening with community components so that in the future, they can be converted into TEDI components or provide guidance to ensure that the design system doesn't deviate too far.
 The maintainer is responsible for the release process. Meaning, the TEDI team ensures that during the development of community components, TEDI components are not (accidentally) altered. This is because, for the convenience of developers, the same repository and libraries are shared.
 
