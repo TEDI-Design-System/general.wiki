@@ -4,7 +4,7 @@ This document outlines the release process for our repositories, including React
 
 ## Branching & release cadence
 
-### 1. Release candidate (rc) Branch
+### 1. Release candidate (rc) branch
 - We continuously release updates to the `rc` branch.
 - This serves as a staging area for testing and validation before a major release.
 
@@ -13,7 +13,7 @@ This document outlines the release process for our repositories, including React
 - During this release, we publish a stable version **without the `rc-` prefix** (e.g., `1.2.0` instead of `rc-1.2.0`).
 - If an urgent fix or critical update is required, we may adjust the schedule accordingly.
 
-### 3. Design Releases
+### 3. Design releases
 - Design component updates happen **irregularly** when the designer decides to release a batch.
 - These releases are included in the **development release notes**, ensuring all new design components are documented alongside regular component changes.
 
