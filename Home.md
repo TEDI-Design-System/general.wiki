@@ -43,12 +43,12 @@ import { Button } from '@tehik-ee/tedi-react/tedi';
 ```
 For Angular:
 ```sh
-import { Button } from '@tehik-ee/tedi-angular';
+import { Button } from '@tehik-ee/tedi-angular/tedi';
 ```
 
 ### Legacy Disainipesa Migration Guide
 
-If you are still using the old Disainipesa component library, refer to the migration guide [here](https://github.com/TEHIK-EE/tedi-design-system/wiki/Migration-from-Disainipesa):
+If you are still using the old Disainipesa component library, refer to the migration guide here: [Migration guide](https://github.com/TEHIK-EE/tedi-design-system/wiki/Migration-from-Disainipesa)
 
 ---
 
