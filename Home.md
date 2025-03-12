@@ -60,7 +60,7 @@ If you are still using the old Disainipesa component library, refer to the migra
   - **Angular:** [@tehik-ee/tedi-angular](https://www.npmjs.com/package/@tehik-ee/tedi-angular)
   - **Core:** [@tehik-ee/tedi-core](https://www.npmjs.com/package/@tehik-ee/tedi-core)
 - **Storybook:** [https://github.tehik.ee/tedi-design-system/](https://github.tehik.ee/tedi-design-system/) (branch-based test environment)
-- **Figma:** [TEDI Design System (draft)](https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(draft)?m=auto)
+- **Figma:** [TEDI Design System (WIP)](https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(draft)?m=auto)
 - **Documentation:** [https://tedi.tehik.ee/1ee8444b7/p/33df89-sissejuhatus](https://tedi.tehik.ee/1ee8444b7/p/33df89-sissejuhatus)
 - **Slack:** [TEHIK Style Guide](https://tehikustiilijuhis.slack.com/)
 
