@@ -102,6 +102,8 @@ For developing React or Angular components, navigate to the respective directori
 - Angular components: `libs/angular-components`
 - Core styles (variables, helper classes, etc.): `libs/tedi-core`
 
+Development guide is explained [here](https://github.com/TEHIK-EE/tedi-design-system?tab=readme-ov-file#tedi-design-system)
+
 ---
 
 ## Branches and Versioning
