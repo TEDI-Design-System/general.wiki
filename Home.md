@@ -1,59 +1,109 @@
-TEDI (**TE**HIK **D**es**i**gn System) is open source design system used in TEHIK. Its goal is to provide toolkit and building blocks for TEHIK partners, designers, developers, product owners etc. It follows [VEERA](https://veera.eesti.ee) guidelines. It provides specific components for designers, implements React components for developers. As a result, provided solution saves development time.
+# TEDI (**TE**HIK **D**es**i**gn System)
 
-TEDI contains two sets of components: community and TEDI (we call them TEDI-READY). Community set is driven by community and resolves special use-cases and TEDI set gives stability and quality therefore implements more basic components.
+TEDI is an open-source design system used in TEHIK. Its goal is to provide a toolkit and building blocks for TEHIK partners, designers, developers, product owners, etc. It follows [VEERA](https://veera.eesti.ee) guidelines. TEDI includes specific components for designers and implements React and Angular components for developers. As a result, the provided solution saves development time.
 
-## Usage
-`npm i @tehik-ee/tedi-design-system`
+TEDI contains two sets of components: **community** and **TEDI (TEDI-READY)**. The community set is driven by the community and resolves special use cases, while the TEDI set ensures stability and quality, focusing on basic components.
 
-## Migration from old Disainipesa component library to TEDI
-1. Remove old dependency from package.json: **@tehik/react-components**
-2. Install TEDI component library
-`npm i @tehik-ee/tedi-design-system`
-3. Find and replace from all files in project: `from '@tehik/react-components'` and replace `from '@tehik-ee/tedi-design-system/community'` (from is important to replace only import statements)
-4. In addition you need to change style location as well:  `import '@tehik/react-components/index.css'` and replace `import '@tehik-ee/tedi-design-system/index.css'`
-5. Repeat the steps for every NPM project.
+---
 
-To get into more detail, please see here: https://github.com/TEHIK-EE/tedi-design-system/wiki/Migration-from-Disainipesa
+## Using TEDI Component Libraries
+
+To use TEDI component libraries in your project, follow these steps:
+
+### Installation
+
+For React:
+```sh
+npm i @tehik-ee/tedi-react
+```
+
+For Angular:
+```sh
+npm i @tehik-ee/tedi-angular
+```
+
+### Adding Styles
+
+For React, import the styles in your application:
+```sh
+import '@tehik-ee/tedi-react/index.css';
+```
+
+For Angular, add the styles to angular.json:
+```sh
+"styles": [
+  "node_modules/@tehik-ee/tedi-angular/index.css"
+]
+```
+### Importing Components
+
+For React:
+```sh
+import { Button } from '@tehik-ee/tedi-react/tedi';
+```
+For Angular:
+```sh
+import { Button } from '@tehik-ee/tedi-angular';
+```
+
+### Legacy Disainipesa Migration Guide
+
+If you are still using the old Disainipesa component library, refer to the migration guide [here](https://github.com/TEHIK-EE/tedi-design-system/wiki/Migration-from-Disainipesa):
+
+---
 
 ## References
 
-* Repository: https://github.com/TEHIK-EE/tedi-design-system
-* NPM: https://www.npmjs.com/package/@tehik-ee/tedi-design-system
-* Storybook: https://github.tehik.ee/tedi-design-system/ (branch based test environment)
-* Figma: https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(draft)?m=auto
-* Documentation: https://tedi.tehik.ee/1ee8444b7/p/33df89-sissejuhatus
-* Slack: https://tehikustiilijuhis.slack.com/
+- **Repository:** [https://github.com/TEHIK-EE/tedi-design-system](https://github.com/TEHIK-EE/tedi-design-system)
+- **NPM:**
+  - **React:** [@tehik-ee/tedi-react](https://www.npmjs.com/package/@tehik-ee/tedi-react)
+  - **Angular:** [@tehik-ee/tedi-angular](https://www.npmjs.com/package/@tehik-ee/tedi-angular)
+  - **Core:** [@tehik-ee/tedi-core](https://www.npmjs.com/package/@tehik-ee/tedi-core)
+- **Storybook:** [https://github.tehik.ee/tedi-design-system/](https://github.tehik.ee/tedi-design-system/) (branch-based test environment)
+- **Figma:** [TEDI Design System (draft)](https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(draft)?m=auto)
+- **Documentation:** [https://tedi.tehik.ee/1ee8444b7/p/33df89-sissejuhatus](https://tedi.tehik.ee/1ee8444b7/p/33df89-sissejuhatus)
+- **Slack:** [TEHIK Style Guide](https://tehikustiilijuhis.slack.com/)
+
+---
 
 ## Development
 
-### Contributor
+### Contributor Workflow
 
-0. You should have open issue in Github.
-1. Fork github repository
-   - Under your forked repository go to Settings -> Pages
-   - Under section "Build and deployment" set "Source" field to "Github Actions".
-   - Under Actions tab enable actions.
-   - Under Environments create new environment named "github-pages".
-     - Make sure that under "Deployment branches and tags" select option "No restriction" is selected.
+1. Open an issue in GitHub.
+2. Fork the GitHub repository.
+   - Under your forked repository, go to **Settings** → **Pages**:
+     - Under "Build and deployment," set the "Source" field to **GitHub Actions**.
+     - Enable **Actions** under the **Actions** tab.
+     - Create a new environment named **github-pages** under **Environments**:
+       - Ensure **No restriction** is selected under "Deployment branches and tags."
+3. Make changes and create a pull request against the `rc` branch in the origin repository.
+4. For changes to TEDI components, deploy your component in the test environment (GitHub Pages):
+   - Deployment is automated via the "Continuous Deployment" GitHub Actions workflow.
+   - If Actions were enabled before commits, the deployment should run automatically. Otherwise, run the workflow manually:
+     - In the sidebar, select "Continuous Deployment" and click "Run workflow."
+   - Monitor the progress under "Continuous Deployment" and copy the generated GitHub Pages link once the "Deploy" step completes.
+   - Add the link to your pull request for review.
 
-2. Make changes and create pull request against origin `rc` branch
-3. If you have contributed to TEDI components, you have to deploy your component in test environment (Github Pages)
-   - Deployment to github pages is done with a Github Actions workflow "Continious Deployment"
-   - If Actions have been enabled before commits, then automatic deployment to Github pages should have run.
-   - If Actions are enabled after the fact, manual run of workflow is needed.
-     - On the side panel select workflow "Continious Deployment" and click "Run workflow" on the right side of the opened panel.
-   - Click on the "Continious Deployment" item in the middle of the main panel to open the progress graph
-   - Last step of the process is "Deploy". Once that step is done, github pages link will appear under its name.
-   - Copy and paste that link to the pull request, so that reviewer can review the effects of your contribution.
-4. For community components, pull request will be reviewed by maintainer and will be merged to `rc` branch. And feature is ready to use with pre-release version
+### Maintainer Workflow
 
-### Maintainer
+1. Open an issue in GitHub.
+2. Create a new branch for your work.
+3. Make changes and create a pull request against the `rc` branch.
+4. Another maintainer will review and merge the pull request. The feature is then ready for use in the pre-release version.
 
-0. You should have open issue in Github.
-1. Create new branch
-2. Make changes and create pull request against rc branch
-3. Pull request will be reviewd by other maintainer and will be merged. And feature is ready to use with pre-release version
+---
 
-### Branches and versioning
+## Directory Structure for Development
 
-Gitflow is described here in detail: [Gitflow](https://github.com/TEHIK-EE/tedi-design-system/wiki/Gitflow)
+For developing React or Angular components, navigate to the respective directories:
+
+- React components: `libs/react-components`
+- Angular components: `libs/angular-components`
+- Core styles (variables, helper classes, etc.): `libs/tedi-core`
+
+---
+
+## Branches and Versioning
+
+Refer to the [Gitflow Guide](https://github.com/TEHIK-EE/tedi-design-system/wiki/Gitflow) for details on branch and version management.
