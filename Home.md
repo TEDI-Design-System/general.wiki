@@ -46,10 +46,6 @@ For Angular:
 import { Button } from '@tehik-ee/tedi-angular/tedi';
 ```
 
-### Legacy Disainipesa Migration Guide
-
-If you are still using the old Disainipesa component library, refer to the migration guide here: [Migration guide](https://github.com/TEHIK-EE/tedi-design-system/wiki/Migration-from-Disainipesa)
-
 ---
 
 ## References
@@ -70,7 +66,7 @@ If you are still using the old Disainipesa component library, refer to the migra
 
 ### Contributor Workflow
 
-1. Open an issue in GitHub.
+1. Open an issue in GitHub. Add information what are you planning to do, for example propose component API, libraries that are planned to use etc. 
 2. Fork the GitHub repository.
    - Under your forked repository, go to **Settings** → **Pages**:
      - Under "Build and deployment," set the "Source" field to **GitHub Actions**.
@@ -94,6 +90,14 @@ If you are still using the old Disainipesa component library, refer to the migra
 
 ---
 
+## TEDY-READY vs Community components
+Description of difference between components can be found here https://github.com/TEHIK-EE/tedi-design-system/wiki/Architecture#community-components
+
+If Community would like to add extra value for creating Components that are as much as TEDI-READY compatible, please follow this Definition of Done: https://github.com/TEHIK-EE/tedi-design-system/wiki/Definition-of-Done#community-components
+
+There will be always extra step (i.e validation and documentation) that needs to be done by TEDI team, but still you can be helpful.
+
+---
 ## Directory Structure for Development
 
 For developing React or Angular components, navigate to the respective directories:
