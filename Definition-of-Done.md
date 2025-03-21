@@ -1,6 +1,6 @@
 # TEDI-Ready Components
 
-## 🎨 Design
+## Design
 - [ ] Component is designed using best practices
   - [ ] Component relies on TEDI variables _(spacing, padding, colors, sizes etc)_ and styles _(shadows, typography)_
   - [ ] Semantic variables are created and used _(new semantic variables are using base-variables)_
@@ -31,7 +31,7 @@ Figma: https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(d
 
 
 
-## 💻 Code & Development
+## Code & Development
 - [ ] The component is developed using best practices, conventions, and modern frontend trends
 - [ ] The component follows **BEM naming conventions** (if applicable)
 - [ ] The component implementation **matches the Figma design**, including all defined states and interactions
@@ -54,7 +54,7 @@ Figma: https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(d
 - [ ] Component is versioned correctly and ready for release if required
 
 
-## 🧪 Testing
+## Testing
 1. The component has been manually WCAG tested
 2. The component has been manually tested with:
    - Chrome
@@ -69,11 +69,11 @@ Figma: https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(d
 8. WCAG guidelines for the component are documented in ZeroHeight
 
 
-# TEDI-READY **Compatible Community** Components
+# TEDI-READY Compatible Community Components
 
 When developing TEDI community components, the requirements are loose. However when you would like to contribute component that is TEDI-READY compatible, following DoD will help TEDI maintenance team to quickly convert it to TEDY-READY.
 
-## 💻 Code & Development
+## Code & Development
 - [ ] The component is developed using best practices, conventions, and modern frontend trends
 - [ ] The component follows **BEM naming conventions** (if applicable)
 - [ ] The component implementation **matches as much as possible the Figma design**, including all defined states and interactions
