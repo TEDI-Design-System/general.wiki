@@ -69,7 +69,7 @@ Figma: https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(d
 8. WCAG guidelines for the component are documented in ZeroHeight
 
 
-# TEDI-READY Compatible Community Components
+# Community Components
 
 When developing TEDI community components, the requirements are loose. However when you would like to contribute component that is TEDI-READY compatible, following DoD will help TEDI maintenance team to quickly convert it to TEDY-READY.
 
