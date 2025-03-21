@@ -14,7 +14,11 @@ Each commit message consists of a **header**, a **body**, and a **footer**.
 ```
 ```
 ## Commit Message Header
-<type>(<scope>): <short summary>
+<type>(<scope>): <short summary> #<issue number>
+  │       │             │              │
+  │       │             │              └─⫸ Issue number that has been created in GitHub
+  │       │             │
+  │       │             │
   │       │             │
   │       │             └─⫸ Summary in present tense. Not capitalized. No period at the end.
   │       │
