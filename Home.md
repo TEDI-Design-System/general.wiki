@@ -90,7 +90,7 @@ import { Button } from '@tehik-ee/tedi-angular/tedi';
 
 ---
 
-## TEDY-READY vs Community components
+## TEDI-READY vs Community components
 Description of difference between components can be found here https://github.com/TEHIK-EE/tedi-design-system/wiki/Architecture#community-components
 
 If Community would like to add extra value for creating Components that are as much as TEDI-READY compatible as possible, please follow this Definition of Done: https://github.com/TEHIK-EE/tedi-design-system/wiki/Definition-of-Done#community-components
