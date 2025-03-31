@@ -47,4 +47,4 @@ One of the code reviewers by default is also a developer from the TEDI team. How
 The maintainer is responsible for the release process. Meaning, the TEDI team ensures that during the development of community components, TEDI components are not (accidentally) altered. This is because, for the convenience of developers, the same repository and libraries are shared.
 
 ## TEDI-READY components
-TEDI components are maintained by a maintainer. To become a TEDI component, it must meet the DoD. This means that a contributor can create a TEDI component, submit the corresponding pull request, and the maintainer must accept it in all parts described in the DoD.
+TEDI components are maintained by a maintainer. To become a TEDI component, it must meet the DoD. This means that a contributor can't create a TEDI-READY component, but only TEDI-READY Compatible Commmunity component, because there is an steps that can't be met. This is explained in DoD: https://github.com/TEHIK-EE/tedi-design-system/wiki/Definition-of-Done#code--development-1
