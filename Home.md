@@ -32,7 +32,7 @@ import '@tehik-ee/tedi-react/index.css';
 For Angular, add the styles to angular.json:
 ```sh
 "styles": [
-  "node_modules/@tehik-ee/tedi-core/index.css"
+  "node_modules/@tehik-ee/tedi-angular/index.css"
 ]
 ```
 ### Importing Components
