@@ -43,7 +43,7 @@ import { Button } from '@tehik-ee/tedi-react/tedi';
 ```
 For Angular:
 ```sh
-import { Button } from '@tehik-ee/tedi-angular/tedi';
+import { ButtonComponent } from '@tehik-ee/tedi-angular/community';
 ```
 
 ---
