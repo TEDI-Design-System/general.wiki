@@ -8,42 +8,44 @@ TEDI contains two sets of components: **community** and **TEDI (TEDI-READY)**. T
 
 ## Using TEDI Component Libraries
 
-To use TEDI component libraries in your project, follow these steps:
+### React installation
 
-### Installation
-
-For React:
 ```sh
 npm i @tehik-ee/tedi-react
 ```
 
-For Angular:
+Include styles
+
+```ts
+import "@tehik-ee/tedi-react/index.css";
+```
+
+Import components:
+
+```ts
+import { Button } from "@tehik-ee/tedi-react/tedi";
+```
+
+---
+
+### Angular installation
+
 ```sh
 npm i @tehik-ee/tedi-angular
 ```
 
-### Adding Styles
+Include styles to `angular.json` or `project.json`:
 
-For React, import the styles in your application:
-```sh
-import '@tehik-ee/tedi-react/index.css';
-```
-
-For Angular, add the styles to angular.json:
-```sh
+```json
 "styles": [
   "node_modules/@tehik-ee/tedi-angular/index.css"
 ]
 ```
-### Importing Components
 
-For React:
-```sh
-import { Button } from '@tehik-ee/tedi-react/tedi';
-```
-For Angular:
-```sh
-import { ButtonComponent } from '@tehik-ee/tedi-angular/community';
+Import components
+
+```ts
+import { ButtonComponent } from "@tehik-ee/tedi-angular/community";
 ```
 
 ---
@@ -56,7 +58,7 @@ import { ButtonComponent } from '@tehik-ee/tedi-angular/community';
   - **Angular:** [@tehik-ee/tedi-angular](https://www.npmjs.com/package/@tehik-ee/tedi-angular)
   - **Core:** [@tehik-ee/tedi-core](https://www.npmjs.com/package/@tehik-ee/tedi-core)
 - **Storybook:** [https://github.tehik.ee/tedi-design-system/](https://github.tehik.ee/tedi-design-system/) (branch-based test environment)
-- **Figma:** [TEDI Design System (WIP)](https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(draft)?m=auto)
+- **Figma:** [TEDI Design System (WIP)](<https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(draft)?m=auto>)
 - **Documentation:** [https://tedi.tehik.ee/1ee8444b7/p/33df89-sissejuhatus](https://tedi.tehik.ee/1ee8444b7/p/33df89-sissejuhatus)
 - **Slack:** [TEHIK Style Guide](https://tehikustiilijuhis.slack.com/)
 
@@ -66,7 +68,7 @@ import { ButtonComponent } from '@tehik-ee/tedi-angular/community';
 
 ### Contributor Workflow
 
-1. Open an issue in GitHub. Add information what are you planning to do, for example propose component API, libraries that are planned to use etc. 
+1. Open an issue in GitHub. Add information what are you planning to do, for example propose component API, libraries that are planned to use etc.
 2. Fork the GitHub repository.
    - Under your forked repository, go to **Settings** → **Pages**:
      - Under "Build and deployment," set the "Source" field to **GitHub Actions**.
@@ -91,6 +93,7 @@ import { ButtonComponent } from '@tehik-ee/tedi-angular/community';
 ---
 
 ## TEDI-READY vs Community components
+
 Description of difference between components can be found here https://github.com/TEHIK-EE/tedi-design-system/wiki/Architecture#community-components
 
 If Community would like to add extra value for creating Components that are as much as TEDI-READY compatible as possible, please follow this Definition of Done: https://github.com/TEHIK-EE/tedi-design-system/wiki/Definition-of-Done#community-components
@@ -98,6 +101,7 @@ If Community would like to add extra value for creating Components that are as m
 There will be always extra step (i.e validation and documentation) that needs to be done by TEDI team, but still you can be helpful.
 
 ---
+
 ## Directory Structure for Development
 
 For developing React or Angular components, navigate to the respective directories:
