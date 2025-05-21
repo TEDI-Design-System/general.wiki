@@ -1,8 +1,8 @@
 TEDI (the design system developed by TEHIK) is built on modern front-end frameworks: React and Angular. Not all systems integrating TEDI can always upgrade to the latest major versions immediately due to technical debt, dependencies, or other constraints.
 
-## Decision Summary
+## Summary
 
-TEDI officially supports:
+### TEDI officially supports:
 - The latest stable version of React and Angular.
 - One major version older of both frameworks, maintained in parallel.
 
