@@ -1,5 +1,3 @@
-# TEDI Design System Migration Guide
-
 This guide helps you migrate from the old **`@tehik-ee/tedi-*`** packages to the new **`@tedi-design-system/*`** packages.
 
 ---
