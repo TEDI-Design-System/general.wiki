@@ -49,7 +49,7 @@ npm install @tedi-design-system/core
 ### 1. Update dependencies
 ```bash
 npm uninstall @tehik-ee/tedi-react
-npm install @tedi-design-system/react @tedi-design-system/core
+npm install @tedi-design-system/react
 ```
 
 ### 2. Update imports
@@ -67,7 +67,7 @@ npm install @tedi-design-system/react @tedi-design-system/core
 ### 1. Update dependencies
 ```bash
 npm uninstall @tehik-ee/tedi-angular
-npm install @tedi-design-system/angular @tedi-design-system/core
+npm install @tedi-design-system/angular
 ```
 
 ### 2. Update imports
