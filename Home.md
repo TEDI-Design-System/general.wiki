@@ -1,4 +1,4 @@
-# TEDI (**TE**HIK **D**es**i**gn System)
+# tedi-design-system aka TEDI
 
 TEDI is an open-source design system used in TEHIK. Its goal is to provide a toolkit and building blocks for TEHIK partners, designers, developers, product owners, etc. It follows [VEERA](https://veera.eesti.ee) guidelines. TEDI includes specific components for designers and implements React and Angular components for developers. As a result, the provided solution saves development time.
 
@@ -11,19 +11,19 @@ TEDI contains two sets of components: **community** and **TEDI (TEDI-READY)**. T
 ### React installation
 
 ```sh
-npm i @tehik-ee/tedi-react
+npm i @tedi-design-system/react
 ```
 
 Include styles
 
 ```ts
-import "@tehik-ee/tedi-react/index.css";
+import "@tedi-design-system/react/index.css";
 ```
 
 Import components:
 
 ```ts
-import { Button } from "@tehik-ee/tedi-react/tedi";
+import { Button } from "@tedi-design-system/react/tedi";
 ```
 
 ---
@@ -31,33 +31,36 @@ import { Button } from "@tehik-ee/tedi-react/tedi";
 ### Angular installation
 
 ```sh
-npm i @tehik-ee/tedi-angular
+npm i @tedi-design-system/angular
 ```
 
 Include styles to `angular.json` or `project.json`:
 
 ```json
 "styles": [
-  "node_modules/@tehik-ee/tedi-angular/index.css"
+  "node_modules/@tedi-design-system/angular/index.css"
 ]
 ```
 
 Import components
 
 ```ts
-import { ButtonComponent } from "@tehik-ee/tedi-angular/community";
+import { ButtonComponent } from "@tedi-design-system/angular/community";
 ```
 
 ---
 
 ## References
 
-- **Repository:** [https://github.com/TEHIK-EE/tedi-design-system](https://github.com/TEHIK-EE/tedi-design-system)
+- **React repository:** [https://github.com/TEDI-Design-System/react](https://github.com/TEDI-Design-System/react)
+- **Angular repository:** [https://github.com/TEDI-Design-System/angular](https://github.com/TEDI-Design-System/angular)
+- **Core repository:** [https://github.com/TEDI-Design-System/core](https://github.com/TEDI-Design-System/core)
 - **NPM:**
-  - **React:** [@tehik-ee/tedi-react](https://www.npmjs.com/package/@tehik-ee/tedi-react)
-  - **Angular:** [@tehik-ee/tedi-angular](https://www.npmjs.com/package/@tehik-ee/tedi-angular)
-  - **Core:** [@tehik-ee/tedi-core](https://www.npmjs.com/package/@tehik-ee/tedi-core)
-- **Storybook:** [https://github.tehik.ee/tedi-design-system/](https://github.tehik.ee/tedi-design-system/) (branch-based test environment)
+  - **React:** [@tedi-design-system/react](https://www.npmjs.com/package/@tedi-design-system/react)
+  - **Angular:** [@tedi-design-system/angular](https://www.npmjs.com/package/@tedi-design-system/angular)
+  - **Core:** [@tedi-design-system/core](https://www.npmjs.com/package/@tedi-design-system/core)
+- **Storybook React:** https://tedi-design-system.github.io/react/ (branch-based test environment)
+- **Storybook Angular:** https://tedi-design-system.github.io/angular/ (branch-based test environment)
 - **Figma:** [TEDI Design System (WIP)](<https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(draft)?m=auto>)
 - **Documentation:** [https://tedi.tehik.ee/1ee8444b7/p/33df89-sissejuhatus](https://tedi.tehik.ee/1ee8444b7/p/33df89-sissejuhatus)
 - **Slack:** [TEHIK Style Guide](https://tehikustiilijuhis.slack.com/)
@@ -94,26 +97,14 @@ import { ButtonComponent } from "@tehik-ee/tedi-angular/community";
 
 ## TEDI-READY vs Community components
 
-Description of difference between components can be found here https://github.com/TEHIK-EE/tedi-design-system/wiki/Architecture#community-components
+Description of difference between components can be found here https://github.com/TEDI-Design-System/general/wiki/Architecture#community-components
 
-If Community would like to add extra value for creating Components that are as much as TEDI-READY compatible as possible, please follow this Definition of Done: https://github.com/TEHIK-EE/tedi-design-system/wiki/Definition-of-Done#community-components
+If Community would like to add extra value for creating Components that are as much as TEDI-READY compatible as possible, please follow this Definition of Done: https://github.com/TEDI-Design-System/general/wiki/Definition-of-Done#community-components
 
 There will be always extra step (i.e validation and documentation) that needs to be done by TEDI team, but still you can be helpful.
 
 ---
 
-## Directory Structure for Development
-
-For developing React or Angular components, navigate to the respective directories:
-
-- React components: `libs/react-components`
-- Angular components: `libs/angular-components`
-- Core styles (variables, helper classes, etc.): `libs/tedi-core`
-
-Development guide is explained [here](https://github.com/TEHIK-EE/tedi-design-system?tab=readme-ov-file#tedi-design-system)
-
----
-
 ## Branches and Versioning
 
-Refer to the [Gitflow Guide](https://github.com/TEHIK-EE/tedi-design-system/wiki/Gitflow) for details on branch and version management.
+Refer to the [Gitflow Guide](https://github.com/TEDI-Design-System/general/wiki/Gitflow) for details on branch and version management.
