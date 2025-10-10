@@ -4,11 +4,11 @@ This guide helps you migrate from the old **`@tehik-ee/tedi-*`** packages to the
 
 ## Package Mapping
 
-| Old Package | New Package | URL for Package | Repository |
-|--------------|-------------|-------------|-------------|
-| `@tehik-ee/tedi-core` | `@tedi-design-system/core` | https://www.npmjs.com/package/@tedi-design-system/core | https://github.com/TEDI-Design-System/core |
-| `@tehik-ee/tedi-react` | `@tedi-design-system/react` | https://www.npmjs.com/package/@tedi-design-system/react | https://github.com/TEDI-Design-System/react |
-| `@tehik-ee/tedi-angular` | `@tedi-design-system/angular` | https://www.npmjs.com/package/@tedi-design-system/angular | https://github.com/TEDI-Design-System/angular |
+| Old Package | New Package | URL for Package | Repository | Storybook |
+|--------------|-------------|-------------|-------------|-------------|
+| `@tehik-ee/tedi-core` | `@tedi-design-system/core` | https://www.npmjs.com/package/@tedi-design-system/core | https://github.com/TEDI-Design-System/core | - |
+| `@tehik-ee/tedi-react` | `@tedi-design-system/react` | https://www.npmjs.com/package/@tedi-design-system/react | https://github.com/TEDI-Design-System/react | https://tedi-design-system.github.io/react/ |
+| `@tehik-ee/tedi-angular` | `@tedi-design-system/angular` | https://www.npmjs.com/package/@tedi-design-system/angular | https://github.com/TEDI-Design-System/angular | https://tedi-design-system.github.io/angular/ |
 
 ---
 
