@@ -54,9 +54,17 @@ npm install @tedi-design-system/react
 
 ### 2. Update imports
 ```bash
-- import { Button, Modal } from '@tehik-ee/tedi-react';
-+ import { Button, Modal } from '@tedi-design-system/react';
+- import { Button, Link } from '@tehik-ee/tedi-react/tedi';
++ import { Button, Link } from '@tedi-design-system/react/tedi';
 ```
+
+or if you use community components:
+
+```bash
+- import { Modal } from '@tehik-ee/tedi-react/community';
++ import { Modal } from '@tedi-design-system/react/community';
+```
+
 ---
 
 ## 3. Migrate Angular Library
@@ -72,8 +80,15 @@ npm install @tedi-design-system/angular
 
 ### 2. Update imports
 ```bash
-- import { ButtonComponent } from '@tehik-ee/tedi-angular';
-+ import { ButtonComponent } from '@tedi-design-system/angular';
+- import { ButtonComponent } from '@tehik-ee/tedi-angular/tedi';
++ import { ButtonComponent } from '@tedi-design-system/angular/tedi';
+```
+
+or if you use community components:
+
+```bash
+- import { FileDropzone } from '@tehik-ee/tedi-angular/community';
++ import { FileDropzone } from '@tedi-design-system/angular/community';
 ```
 
 Run checks:
