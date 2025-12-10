@@ -23,7 +23,7 @@ This document outlines the release process for our repositories, including React
 
 ## Release notes & changelog
 - Full release notes for **React, Angular, and Tedi Core** components are maintained here:  
-  [Release Notes](https://zeroheight.com/1ee8444b7/p/0316fd-release-notes)
+  [Release Notes](https://www.tedi.ee/1ee8444b7/p/0316fd-release-notes)
 - GitHub also tracks the changelog of commits and releases automatically.
 
 This process ensures a structured approach to releasing updates while allowing flexibility for urgent changes and design-driven improvements.
