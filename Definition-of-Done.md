@@ -31,7 +31,7 @@
   - [ ] **Add changes to release notes draft** in Zeroheight _- release notes is published once a month_
   - [ ] Clean component from comments _(optional)_ 
   - [ ] Add component specific **release notes** time and notes to the footer of the frame in Figma
-  - [ ] Update [statuses page in Zeroheight](https://tedi.tehik.ee/1ee8444b7/p/300e17-komponentide-staatused)
+  - [ ] Update [statuses page in Zeroheight](https://www.tedi.ee/1ee8444b7/p/300e17-komponentide-staatused)
 
 
 Figma: https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(draft)?m=auto
