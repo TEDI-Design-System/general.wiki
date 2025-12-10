@@ -62,7 +62,7 @@ import { ButtonComponent } from "@tedi-design-system/angular/community";
 - **Storybook React:** https://storybook.tedi.ee/react (branch-based test environment)
 - **Storybook Angular:** https://storybook.tedi.ee/angular (branch-based test environment)
 - **Figma:** [TEDI Design System (WIP)](<https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(draft)?m=auto>)
-- **Documentation:** [https://tedi.tehik.ee/1ee8444b7/p/33df89-sissejuhatus](https://tedi.tehik.ee/1ee8444b7/p/33df89-sissejuhatus)
+- **Documentation:** [https://www.tedi.ee/1ee8444b7/p/33df89-sissejuhatus](https://tedi.tehik.ee/1ee8444b7/p/33df89-sissejuhatus)
 - **Slack:** [TEHIK Style Guide](https://tehikustiilijuhis.slack.com/)
 
 ---
