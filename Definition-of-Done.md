@@ -42,7 +42,7 @@ Figma: https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(d
   - [ ] **Links are added** - _cross reference to Figma and both Storybooks_
 - [ ] **Accessibility page** is created - _includes instructions to meet accessibility requirements_
 - [ ] **Writing principles** is created _(optional)_ - _added only if the component includes text_
-- [ ] Update [statuses page in Zeroheight](https://tedi.tehik.ee/1ee8444b7/p/300e17-komponentide-staatused)
+- [ ] Update [statuses page in Zeroheight](https://www.tedi.ee/1ee8444b7/p/300e17-komponentide-staatused)
 
 
 
@@ -67,7 +67,7 @@ Figma: https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(d
 - [ ] **Semantic commit format** is used (for `semantic-release`)
 - [ ] External libraries **comply with [validated open source licenses](https://github.com/TEHIK-EE/tedi-design-system/wiki/Definition-of-Done#validated-open-source-component-licences)**
 - [ ] Component is versioned correctly and ready for release if required
-- [ ] Update [statuses page in Zeroheight](https://tedi.tehik.ee/1ee8444b7/p/300e17-komponentide-staatused)
+- [ ] Update [statuses page in Zeroheight](https://www.tedi.ee/1ee8444b7/p/300e17-komponentide-staatused)
 
 
 ## Testing
@@ -83,7 +83,7 @@ Figma: https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(d
    - iPad
 4. The component is tested on different screen sizes
 5. WCAG guidelines for the component are documented in ZeroHeight
-6. [Statuses page in Zeroheight is updated](https://tedi.tehik.ee/1ee8444b7/p/300e17-komponentide-staatused)
+6. [Statuses page in Zeroheight is updated](https://www.tedi.ee/1ee8444b7/p/300e17-komponentide-staatused)
 
 
 # Community Components
