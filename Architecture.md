@@ -1,6 +1,6 @@
 ## Conception
 
-<img width="1000" height="563" alt="image (17)" src="https://github.com/user-attachments/assets/c828feea-fa2d-4129-8a2c-eefdda46ca90" />
+<img width="1000" alt="tedi_arhitektuur" src="https://github.com/user-attachments/assets/cb016f64-d59a-4a32-8678-088bb478309b" />
 
 
 
