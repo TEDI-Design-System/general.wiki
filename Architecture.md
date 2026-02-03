@@ -1,6 +1,6 @@
 ## Conception
 
-<img width="3840" height="2160" alt="image (17)" src="https://github.com/user-attachments/assets/ed3ce96a-b322-462c-9b96-3a70a9fba20f" />
+<img width="1000" height="563" alt="image (17)" src="https://github.com/user-attachments/assets/c828feea-fa2d-4129-8a2c-eefdda46ca90" />
 
 
 
