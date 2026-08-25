@@ -103,7 +103,7 @@ When developing TEDI community components, the requirements are loose. However w
   - [ ] Include edge cases, empty/error states
 - [ ] Component’s **API (props, slots, events)** is documented
 - [ ] **Semantic commit format** is used (for `semantic-release`)
-- [ ] External libraries **comply with [validated open source licenses](https://github.com/TEHIK-EE/tedi-design-system/wiki/Definition-of-Done#validated-open-source-component-licences)**
+- [ ] External libraries **comply with [validated open source licenses](https://github.com/TEDI-Design-System/general/wiki/Definition-of-Done#validated-open-source-component-licences)**
 
 # Validated open source component licences
 
