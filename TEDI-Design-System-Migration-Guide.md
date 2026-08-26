@@ -27,6 +27,17 @@ This guide helps you migrate from the old **`@tehik-ee/tedi-*`** packages to the
 **From:** `@tehik-ee/tedi-core`  
 **To:** `@tedi-design-system/core`
 
+`@tedi-design-system/core` is a dependency of both `@tedi-design-system/react` and
+`@tedi-design-system/angular`, so it is installed automatically with either library. If you added the
+old core package only to satisfy the component library, uninstall it and skip the rest of this
+section:
+
+```bash
+npm uninstall @tehik-ee/tedi-core
+```
+
+Migrate it explicitly only if your project uses core's variables, mixins or utility classes directly.
+
 ### 1. Update dependencies
 ```bash
 npm uninstall @tehik-ee/tedi-core
@@ -34,9 +45,12 @@ npm install @tedi-design-system/core
 ```
 
 ### 2. Update imports
-```bash
-- import from '@tehik-ee/tedi-core';
-+ import from '@tedi-design-system/core';
+
+Core is an SCSS package with no JavaScript entry point, so this is an SCSS import:
+
+```diff
+- @use "@tehik-ee/tedi-core/index";
++ @use "@tedi-design-system/core/index";
 ```
 
 ---
@@ -53,16 +67,23 @@ npm install @tedi-design-system/react
 ```
 
 ### 2. Update imports
-```bash
+```diff
 - import { Button, Link } from '@tehik-ee/tedi-react/tedi';
 + import { Button, Link } from '@tedi-design-system/react/tedi';
 ```
 
 or if you use community components:
 
-```bash
+```diff
 - import { Modal } from '@tehik-ee/tedi-react/community';
 + import { Modal } from '@tedi-design-system/react/community';
+```
+
+### 3. Update the styles import
+
+```diff
+- import '@tehik-ee/tedi-react/index.css';
++ import '@tedi-design-system/react/index.css';
 ```
 
 ---
@@ -79,16 +100,25 @@ npm install @tedi-design-system/angular
 ```
 
 ### 2. Update imports
-```bash
+```diff
 - import { ButtonComponent } from '@tehik-ee/tedi-angular/tedi';
 + import { ButtonComponent } from '@tedi-design-system/angular/tedi';
 ```
 
 or if you use community components:
 
-```bash
-- import { FileDropzone } from '@tehik-ee/tedi-angular/community';
-+ import { FileDropzone } from '@tedi-design-system/angular/community';
+```diff
+- import { FileDropzoneComponent } from '@tehik-ee/tedi-angular/community';
++ import { FileDropzoneComponent } from '@tedi-design-system/angular/community';
+```
+
+### 3. Update the styles path in `angular.json`
+
+```diff
+  "styles": [
+-   "node_modules/@tehik-ee/tedi-angular/index.css"
++   "node_modules/@tedi-design-system/angular/index.css"
+  ]
 ```
 
 Run checks:
@@ -118,6 +148,7 @@ Ensure everything builds, tests, and linting pass successfully.
 |------|--------------|
 | Replace Imports | Update all `@tehik-ee/tedi-*` imports |
 | Update Packages | Install new `@tedi-design-system/*` versions |
+| Update Styles | Repoint the `index.css` import or `angular.json` styles path |
 | Verify APIs | Adjust for renamed props, modules, and tokens |
 | Clean & Test | Rebuild, lint, and test your application |
 
