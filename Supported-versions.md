@@ -2,8 +2,8 @@ TEDI (the design system developed by TEHIK) is built on modern front-end framewo
 
 The version support policy is decided in the architecture decision records:
 
-- [ADR-001: React and Angular version support policy](https://github.com/TEDI-Design-System/general/blob/main/ADR/Development/ADR-001-version-support.md) — the original policy (in Estonian)
-- [ADR-002: Updated Angular version support policy](https://github.com/TEDI-Design-System/general/blob/main/ADR/Development/ADR-002-angular-version-support.md) — supersedes ADR-001 for Angular (in Estonian)
+- [ADR-001: React and Angular version support policy](https://github.com/TEDI-Design-System/general/blob/main/ADR/Development/ADR-001-version-support.md): the original policy (in Estonian)
+- [ADR-002: Updated Angular version support policy](https://github.com/TEDI-Design-System/general/blob/main/ADR/Development/ADR-002-angular-version-support.md): supersedes ADR-001 for Angular (in Estonian)
 
 ## Summary
 

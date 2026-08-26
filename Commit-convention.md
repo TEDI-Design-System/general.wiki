@@ -2,7 +2,7 @@
 
 1. Before committing, a diff must be made for all files to be committed, and the diff must be reviewed. Specific environment files or other irrelevant information must not be committed.
 2. Each task must be in its own branch. For a GitHub issue like "Add new component #8", the branch would be `feat/8-add-new-component`. See [Branch name](#branch-name) below.
-3. Commit messages must follow the [commit message format recommended by semantic-release](https://github.com/semantic-release/semantic-release?tab=readme-ov-file#commit-message-format), based on the Angular conventions. Releases are produced from these messages, so the format is not cosmetic — an incorrectly typed commit produces the wrong version, or no release at all.
+3. Commit messages must follow the [commit message format recommended by semantic-release](https://github.com/semantic-release/semantic-release?tab=readme-ov-file#commit-message-format), based on the Angular conventions. Releases are produced from these messages, so the format is not cosmetic, an incorrectly typed commit produces the wrong version, or no release at all.
 
 Each commit message consists of a **header**, a **body** and a **footer**:
 
@@ -52,10 +52,10 @@ The issue number comes **first**, directly after the type. Use lowercase and sep
 
 The branch type uses the same vocabulary as the commit type. In practice these four cover nearly everything:
 
-* **feat** — new features
-* **fix** — bug fixes for existing components and code
-* **chore** — maintenance work that is not a feature or a fix
-* **docs** — documentation only changes
+* **feat**: new features
+* **fix**: bug fixes for existing components and code
+* **chore**: maintenance work that is not a feature or a fix
+* **docs**: documentation only changes
 
 Branches created by automation (for example `dependabot/...`) do not follow this convention and are not expected to.
 
@@ -126,11 +126,11 @@ Similarly, a deprecation section must start with `DEPRECATED: ` followed by a sh
 | --- | --- |
 | `fix(button): stop icon overflowing on narrow viewports #123` | Patch release |
 | `feat(button): add 'loading' state #321` | Minor release |
-| `feat(table): remove deprecated 'sortable' prop #333`<br/><br/>`BREAKING CHANGE: The 'sortable' prop has been removed.`<br/>`Use 'sortBy' instead — see the migration guide.` | Major release<br/>(the `BREAKING CHANGE:` token must be in the footer) |
+| `feat(table): remove deprecated 'sortable' prop #333`<br/><br/>`BREAKING CHANGE: The 'sortable' prop has been removed.`<br/>`Use 'sortBy' instead. See the migration guide.` | Major release<br/>(the `BREAKING CHANGE:` token must be in the footer) |
 | `chore(deps): bump eslint to 9.0.0 #444` | No release |
 
 ## Task references
 
 Every commit must reference a task. If there is a need to do something for which no task exists, a task must be created first.
 
-The exception is commits produced by automation — `chore(release):` commits created by semantic-release, and dependency updates raised by dependabot. These have no issue to reference.
+The exception is commits produced by automation, such as `chore(release):` commits created by semantic-release, and dependency updates raised by dependabot. These have no issue to reference.

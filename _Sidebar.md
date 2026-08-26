@@ -1,4 +1,4 @@
-### [Home](https://github.com/TEDI-Design-System/general/wiki)
+### [TEDI Design System](https://github.com/TEDI-Design-System/general/wiki)
 
 **Using TEDI**
 

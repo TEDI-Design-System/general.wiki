@@ -2,7 +2,7 @@
 
 <img width="1000" alt="tedi_arhitektuur" src="https://github.com/user-attachments/assets/cb016f64-d59a-4a32-8678-088bb478309b" />
 
-TEDI Figma is the source of truth for design. It is implemented as component libraries, which are documented in Storybook — one per framework. Consuming projects use TEDI in one of two ways: either they build their own internal design system and component library on top of TEDI and feed their micro frontends from it, or they consume TEDI directly in their frontend alongside a project-level Figma prototype.
+TEDI Figma is the source of truth for design. It is implemented as component libraries, which are documented in Storybook, one per framework. Consuming projects use TEDI in one of two ways: either they build their own internal design system and component library on top of TEDI and feed their micro frontends from it, or they consume TEDI directly in their frontend alongside a project-level Figma prototype.
 
 ## Libraries and repositories
 
@@ -14,11 +14,11 @@ TEDI is split across three repositories, each publishing its own npm package.
 | [react](https://github.com/TEDI-Design-System/react) | `@tedi-design-system/react` | React implementation of the design system | [React Storybook](https://storybook.tedi.ee/react) |
 | [angular](https://github.com/TEDI-Design-System/angular) | `@tedi-design-system/angular` | Angular implementation of the design system | [Angular Storybook](https://storybook.tedi.ee/angular) |
 
-`core` is a dependency of both component libraries, so consumers install only the library for their framework and `core` comes with it. Contributors work in `core` when changing variables, tokens or shared styles — a change there affects both frameworks.
+`core` is a dependency of both component libraries, so consumers install only the library for their framework and `core` comes with it. Contributors work in `core` when changing variables, tokens or shared styles, a change there affects both frameworks.
 
 ## Component tiers
 
-Both component libraries contain two tiers of components: **TEDI-READY** and **Community**. The tier determines who maintains the component and which quality bar it has to meet. It is independent of the framework — each library has both tiers.
+Both component libraries contain two tiers of components: **TEDI-READY** and **Community**. The tier determines who maintains the component and which quality bar it has to meet. It is independent of the framework, each library has both tiers.
 
 | Tier | Source | React entry point | Angular entry point |
 | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ On top of that shared shape, each framework adds what it needs:
 - **React** keeps `styles/` and `docs/` inside each tier, and declares both entry points as
   subpath `exports` in `package.json`.
 - **Angular** adds `directives/`, `services/`, `tokens/` and `utils/` to the `tedi` tier, and
-  an `ng-package.json` in each tier — these are ng-packagr secondary entry points, which is how
+  an `ng-package.json` in each tier. These are ng-packagr secondary entry points, which is how
   the two subpaths are produced. Storybook documentation, global styles and dev tooling are
   shared across tiers in `src/docs/`, `src/styles/` and `src/dev-tools/`.
 
@@ -93,7 +93,7 @@ In Storybook, under Community section are located community components. This mea
 
 ### Scope
 
-The TEDI team (maintainer) does not control the content of community components or intervene in their design, except in the ways described below. Requirements are deliberately loose — see the [Community Components section of the DoD](https://github.com/TEDI-Design-System/general/wiki/Definition-of-Done#community-components) for the bar that makes a community component easy to convert to TEDI-READY later.
+The TEDI team (maintainer) does not control the content of community components or intervene in their design, except in the ways described below. Requirements are deliberately loose, see the [Community Components section of the DoD](https://github.com/TEDI-Design-System/general/wiki/Definition-of-Done#community-components) for the bar that makes a community component easy to convert to TEDI-READY later.
 
 ### Review
 
@@ -103,10 +103,10 @@ Merging is restricted to team members. Repository permissions are managed throug
 
 ### Release responsibility
 
-The maintainer is responsible for the release process. Meaning, the TEDI team ensures that during the development of community components, TEDI components are not (accidentally) altered. This applies within each library: both tiers live in the same repository and ship in the same npm package, so a change under `community/` sits next to — and releases together with — the TEDI-READY components.
+The maintainer is responsible for the release process. Meaning, the TEDI team ensures that during the development of community components, TEDI components are not (accidentally) altered. This applies within each library: both tiers live in the same repository and ship in the same npm package, so a change under `community/` sits next to (and releases together with) the TEDI-READY components.
 
 ## TEDI-READY components
 
 TEDI-READY components are maintained by the TEDI team. They form the stable, quality-assured core of the design system and are the components that projects are expected to build on.
 
-To become a TEDI-READY component, a component must meet the [Definition of Done](https://github.com/TEDI-Design-System/general/wiki/Definition-of-Done). Some of those steps — design validation and Zeroheight documentation among them — can only be carried out by the TEDI team. A contributor therefore cannot create a TEDI-READY component directly, only a TEDI-READY compatible community component, which the maintainer can then convert. This is explained in the DoD: https://github.com/TEDI-Design-System/general/wiki/Definition-of-Done#code--development-community
+To become a TEDI-READY component, a component must meet the [Definition of Done](https://github.com/TEDI-Design-System/general/wiki/Definition-of-Done). Some of those steps (design validation and Zeroheight documentation among them) can only be carried out by the TEDI team. A contributor therefore cannot create a TEDI-READY component directly, only a TEDI-READY compatible community component, which the maintainer can then convert. This is explained in the DoD: https://github.com/TEDI-Design-System/general/wiki/Definition-of-Done#code--development-community

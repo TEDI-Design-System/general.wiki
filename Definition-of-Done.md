@@ -48,7 +48,7 @@
 - [ ] Linter passes
 - [ ] The component is **exported from its tier barrel** _(`src/tedi/index.ts`; Angular components are picked up through the tier's `ng-package.json` entry point)_
 - [ ] The component has **unit tests** with at least **80% code coverage** _(the Jest `coverageThreshold` gate)_
-- [ ] CodeCov passes its threshold _(80% on the changed code, with 10% tolerance — a separate gate from the Jest one above)_
+- [ ] CodeCov passes its threshold _(80% on the changed code, with 10% tolerance, a separate gate from the Jest one above)_
 - [ ] The component has passed **code review**
 - [ ] The component has passed **Chromatic visual review**
 - [ ] **Storybook stories** are created:

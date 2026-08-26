@@ -1,11 +1,9 @@
-# TEDI Design System
-
-Developer documentation for the TEDI component libraries. TEDI itself — what it is, the design guidelines and the component documentation — lives on [tedi.ee](https://www.tedi.ee/1ee8444b7/p/33df89-sissejuhatus).
+Developer documentation for the TEDI component libraries. TEDI itself (what it is, the design guidelines and the component documentation) lives on [tedi.ee](https://www.tedi.ee/1ee8444b7/p/33df89-sissejuhatus).
 
 | Looking for | Go to |
 | --- | --- |
 | What TEDI is, design guidelines, component documentation | [tedi.ee](https://www.tedi.ee/1ee8444b7/p/33df89-sissejuhatus) |
-| Component usage, props, live examples | Storybook — [React](https://storybook.tedi.ee/react), [Angular](https://storybook.tedi.ee/angular) |
+| Component usage, props, live examples | Storybook: [React](https://storybook.tedi.ee/react), [Angular](https://storybook.tedi.ee/angular) |
 | How to install and use the libraries in a project | [Using TEDI](#using-tedi) below |
 | How to contribute to the libraries | [Contributing](#contributing) below |
 
@@ -45,15 +43,15 @@ TEDI has two component tiers, **TEDI-Ready** and **community**, which differ in 
 ## References
 
 - **Repositories:**
-  - [react](https://github.com/TEDI-Design-System/react) — React component library
-  - [angular](https://github.com/TEDI-Design-System/angular) — Angular component library
-  - [core](https://github.com/TEDI-Design-System/core) — shared variables, tokens and styles
-  - [design](https://github.com/TEDI-Design-System/design) — design related issues, wishes and topics
+  - [react](https://github.com/TEDI-Design-System/react): React component library
+  - [angular](https://github.com/TEDI-Design-System/angular): Angular component library
+  - [core](https://github.com/TEDI-Design-System/core): shared variables, tokens and styles
+  - [design](https://github.com/TEDI-Design-System/design): design related issues, wishes and topics
 - **NPM:**
   - [@tedi-design-system/react](https://www.npmjs.com/package/@tedi-design-system/react)
   - [@tedi-design-system/angular](https://www.npmjs.com/package/@tedi-design-system/angular)
   - [@tedi-design-system/core](https://www.npmjs.com/package/@tedi-design-system/core)
-- **Storybook:** [storybook.tedi.ee](https://storybook.tedi.ee/) — pick React or Angular, then the branch you want (branch-based test environment)
+- **Storybook:** [storybook.tedi.ee](https://storybook.tedi.ee/), pick React or Angular, then the branch you want (branch-based test environment)
 - **Figma:** [TEDI Design System](<https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(draft)?m=auto>)
-- **Zeroheight:** [https://www.tedi.ee/1ee8444b7/p/33df89-sissejuhatus](https://www.tedi.ee/1ee8444b7/p/33df89-sissejuhatus)
-- **Slack:** [TEHIK Style Guide](https://tehikustiilijuhis.slack.com/)
+- **Zeroheight:** [tedi.ee](https://www.tedi.ee/1ee8444b7/p/33df89-sissejuhatus), design guidelines and component documentation
+- **Slack:** [TEDI](https://tedisystem.slack.com/)
