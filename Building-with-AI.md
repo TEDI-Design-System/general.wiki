@@ -27,12 +27,6 @@ npx skills add https://github.com/tedi-design-system/angular --skill tedi-angula
 
 Install only the skill for the framework you are using. Both are published: [tedi-react](https://www.skills.sh/tedi-design-system/react/tedi-react) and [tedi-angular](https://www.skills.sh/tedi-design-system/angular/tedi-angular).
 
-## Grounding generated React UI
-
-For React there is a further reference the agent can use: [`DESIGN.md`](https://github.com/TEDI-Design-System/react/blob/rc/DESIGN.md), the machine-readable description of the design system. It carries the semantic token table, the TEDI-Ready component rules and guidance on where to look things up, which is what keeps generated markup on-system.
-
-Two rules from it are worth knowing whatever tooling you use: never rebuild something TEDI already provides, and never restyle a TEDI component from outside it. If a component has no prop for what you want, that is a signal the design is off-system rather than a reason to override it.
-
 ## See also
 
 - [Designing with AI](https://github.com/TEDI-Design-System/general/wiki/Designing-with-AI) for prototyping with Claude Design and Figma Make

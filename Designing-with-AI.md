@@ -3,7 +3,7 @@ TEDI can be used as the design system behind AI design tools, so that generated 
 > **React only.** The AI design tools handle React natively and do not support Angular. Everything on this page applies to `@tedi-design-system/react`.
 
 
-**The source of truth is [`DESIGN.md`](https://github.com/TEDI-Design-System/react/blob/rc/DESIGN.md) in the React repository.** It is the machine-readable description of the design system, semantic tokens, TEDI-Ready component rules, and the detailed setup for both tools below. This page orients you; that file has the specifics and is kept current with the code.
+**The source of truth is [`DESIGN.md`](https://github.com/TEDI-Design-System/react/blob/rc/DESIGN.md) in the React repository.** It is the machine-readable description of the design system, semantic tokens, TEDI-Ready component rules, guidance on where to look things up, and the detailed setup for both tools below. This page orients you; that file has the specifics and is kept current with the code.
 
 ## Claude Design
 
