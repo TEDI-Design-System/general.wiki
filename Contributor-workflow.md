@@ -36,4 +36,4 @@ Each library ships a `contributing` skill that guides development inside that re
 
 [ai-skills](https://github.com/TEDI-Design-System/ai-skills) packages the contributor skills as a Claude Code plugin marketplace, so they can be installed rather than copied. It is a work in progress.
 
-These are contributor skills. The skills for *using* TEDI in your own application, and the AI design tooling, are covered in [Designing with AI](https://github.com/TEDI-Design-System/general/wiki/Designing-with-AI).
+These are contributor skills. For *using* TEDI in your own application see [Building with AI](https://github.com/TEDI-Design-System/general/wiki/Building-with-AI), and for prototyping see [Designing with AI](https://github.com/TEDI-Design-System/general/wiki/Designing-with-AI).

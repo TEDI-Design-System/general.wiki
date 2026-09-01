@@ -10,7 +10,7 @@ TEDI is split across three repositories, each publishing its own npm package.
 
 | Repository | Package | Contains | Storybook |
 | --- | --- | --- | --- |
-| [core](https://github.com/TEDI-Design-System/core) | `@tedi-design-system/core` | SCSS variables, design tokens, mixins, typography, fonts, icons and utility classes shared by both frameworks | — |
+| [core](https://github.com/TEDI-Design-System/core) | `@tedi-design-system/core` | SCSS variables, design tokens, mixins, typography, fonts, icons and utility classes shared by both frameworks | none |
 | [react](https://github.com/TEDI-Design-System/react) | `@tedi-design-system/react` | React implementation of the design system | [React Storybook](https://storybook.tedi.ee/react) |
 | [angular](https://github.com/TEDI-Design-System/angular) | `@tedi-design-system/angular` | Angular implementation of the design system | [Angular Storybook](https://storybook.tedi.ee/angular) |
 

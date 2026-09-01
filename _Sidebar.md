@@ -5,6 +5,7 @@
 - [Getting started (React)](https://storybook.tedi.ee/react/main/?path=/docs/documentation-get-started--get-started)
 - [Getting started (Angular)](https://storybook.tedi.ee/angular/main/?path=/docs/documentation-get-started--get-started)
 - [Supported versions](https://github.com/TEDI-Design-System/general/wiki/Supported-versions)
+- [Building with AI](https://github.com/TEDI-Design-System/general/wiki/Building-with-AI)
 - [Designing with AI](https://github.com/TEDI-Design-System/general/wiki/Designing-with-AI)
 - [Release process](https://github.com/TEDI-Design-System/general/wiki/Release-process)
 - [Migration guide](https://github.com/TEDI-Design-System/general/wiki/TEDI-Design-System-Migration-Guide)

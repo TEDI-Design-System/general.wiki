@@ -1,6 +1,7 @@
 TEDI can be used as the design system behind AI design tools, so that generated prototypes are built from real TEDI components rather than approximations that have to be rebuilt by hand.
 
-> **React only.** The AI design tools handle React natively and do not support Angular. Everything on this page applies to `@tedi-design-system/react`. Angular consumers still get an [AI skill](#ai-skills-for-consumers).
+> **React only.** The AI design tools handle React natively and do not support Angular. Everything on this page applies to `@tedi-design-system/react`.
+
 
 **The source of truth is [`DESIGN.md`](https://github.com/TEDI-Design-System/react/blob/rc/DESIGN.md) in the React repository.** It is the machine-readable description of the design system, semantic tokens, TEDI-Ready component rules, and the detailed setup for both tools below. This page orients you; that file has the specifics and is kept current with the code.
 
@@ -42,13 +43,7 @@ A generating agent will silently reach for utility classes instead of a componen
 Two rules hold whatever the stack: never rebuild something TEDI already provides, and never restyle a TEDI component from outside it. The absence of a prop is a signal that the design is off-system, not a reason to override it.
 
 
-## AI skills for consumers
+## See also
 
-Separately from the design tools above, **both** libraries ship an agent skill for building UIs with TEDI, covering component usage, forms integration and theming:
-
-- [`tedi-react`](https://github.com/TEDI-Design-System/react#ai-skills)
-- [`tedi-angular`](https://github.com/TEDI-Design-System/angular#ai-skills)
-
-These work with Claude Code, Cursor, Codex and other agents, and are unaffected by the React-only limitation on the design tools.
-
-Skills for *contributing* to TEDI are covered in [Contributor workflow](https://github.com/TEDI-Design-System/general/wiki/Contributor-workflow#ai-tooling-for-contributors).
+- [Building with AI](https://github.com/TEDI-Design-System/general/wiki/Building-with-AI) for the agent skills that build UIs with TEDI in your own application, React and Angular both
+- [Contributor workflow](https://github.com/TEDI-Design-System/general/wiki/Contributor-workflow#ai-tooling-for-contributors) for the skills used to change TEDI itself

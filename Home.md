@@ -5,6 +5,8 @@ Developer documentation for the TEDI component libraries. TEDI itself (what it i
 | What TEDI is, design guidelines, component documentation | [tedi.ee](https://www.tedi.ee/1ee8444b7/p/33df89-sissejuhatus) |
 | Component usage, props, live examples | Storybook: [React](https://storybook.tedi.ee/react), [Angular](https://storybook.tedi.ee/angular) |
 | How to install and use the libraries in a project | [Using TEDI](#using-tedi) below |
+| Writing application code with an AI agent | [Building with AI](https://github.com/TEDI-Design-System/general/wiki/Building-with-AI) |
+| Prototyping screens with AI | [Designing with AI](https://github.com/TEDI-Design-System/general/wiki/Designing-with-AI) |
 | How to contribute to the libraries | [Contributing](#contributing) below |
 
 ---
@@ -20,7 +22,8 @@ Installation and setup live in Storybook, next to the components they document:
 | --- | --- |
 | [Release process](https://github.com/TEDI-Design-System/general/wiki/Release-process) | Release cycle, versions and where to find release notes |
 | [Supported versions](https://github.com/TEDI-Design-System/general/wiki/Supported-versions) | Which React and Angular majors are supported, and for how long |
-| [Designing with AI](https://github.com/TEDI-Design-System/general/wiki/Designing-with-AI) | Using TEDI with Claude Design and Figma Make, and the consumer AI skills |
+| [Building with AI](https://github.com/TEDI-Design-System/general/wiki/Building-with-AI) | Agent skills for building UIs with TEDI in your own application, React and Angular |
+| [Designing with AI](https://github.com/TEDI-Design-System/general/wiki/Designing-with-AI) | Prototyping with Claude Design and Figma Make, React only |
 | [Migration guide](https://github.com/TEDI-Design-System/general/wiki/TEDI-Design-System-Migration-Guide) | Still using TEDI from the `@tehik-ee/tedi-*` packages? Migrate to `@tedi-design-system/*` with this guide. |
 
 ---

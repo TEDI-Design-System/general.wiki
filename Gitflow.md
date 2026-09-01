@@ -22,7 +22,7 @@ The three repositories do not all release from the same branch:
 | --- | --- | --- |
 | react | `main` | `rc` |
 | angular | `main` | `rc` |
-| core | `rc` | — |
+| core | `rc` | none |
 
 `core` releases directly from `rc` and does not use `main`. Keep this in mind when reading the flow below: it applies to `react` and `angular`.
 
