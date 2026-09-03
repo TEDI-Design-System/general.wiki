@@ -2,7 +2,7 @@ This page describes how the TEDI libraries are released: `react`, `angular` and 
 
 ## Release cadence
 
-The aim is a stable release roughly once a month, usually on a Thursday. The exact date moves (holidays, vacations and the state of `rc` all shift it) so treat the cadence as a target rather than a fixed schedule. If an urgent fix is required, the schedule is adjusted or the fix is released as a [hotfix](https://github.com/TEDI-Design-System/general/wiki/Gitflow#hotfix-branches).
+The aim is a stable release roughly once a month, usually on last Thursday. The exact date moves (holidays, vacations and the state of `rc` all shift it) so treat the cadence as a target rather than a fixed schedule. If an urgent fix is required, the schedule is adjusted or the fix is released as a [hotfix](https://github.com/TEDI-Design-System/general/wiki/Gitflow#hotfix-branches).
 
 How much the version increases is decided by the commits in the release, not by the calendar: a breaking change produces a major version, a new feature a minor one, a fix a patch. A monthly release is therefore not automatically a major release, recent ones have been a mix of minor and major.
 
