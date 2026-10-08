@@ -1,40 +1,33 @@
 # TEDI-Ready Components
 
 ## Design
-- [ ] Component is designed using best practices:
-  - [ ] Relies on **TEDI variables** _(spacing, padding, colors, sizes etc)_ and styles _(shadows, typography)_
-    - [ ] Create semantic variables if needed
-  - [ ] **Different variants** are created according to the needs
-  - [ ] Has **dark theme**
-  - [ ] Has **passed WCAG AA** test in Figma
-  - [ ] Is tested by another designer - _**design review**: short texts, long texts, property naming etc - usability of the component for designers_
-  - [ ] Is **responsive or adaptive**, is tested on small and large device - _if needed mobile version is created_
-  - [ ] Is technically up to date according to new Figma features
-- [ ] Component has following statuses:
-  - [ ] **Status badges** if its design, React component or/and Angular component is ready - _on top of the frame: ✓ Figma, ✓ React, ✓ Angular_
-  - [ ] **Informative badges** _(frame header)_:
-    - [ ] If it's detachable _(optional)_ - _meaning you can detach the component and adjust it using variables_
-    - [ ] If it's tested against WCAG AA level
-    - [ ] If it's documented
-  - [ ] **Ready for dev** _(built in Figma status)_ - _if it's not yet developed in both React and Angular_
-  - [ ] **Variant level status properties** ("//Angular dev: done/not done" and "//React dev: done/not done") - _statuses are removed after the component variant is developed in both_
-- [ ] Component has a **Documentation section** - _includes links to Storybook (React and/or Angular) and Zeroheight_
-- [ ] Component has a **Tips and Tricks section** - _instruction section which includes extra notes if there's something design specific other designers should know_
-- [ ] Component is published:
-  - [ ] **In Figma file** - _library publish for the TEDI-Ready Figma file, add correct notes what was changed_
-  - [ ] **Figma version nr is updated** - _Figma version update [according to the rules](https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-READY-2.15.25?node-id=14930-122933&t=tV6tckof7HQ6o9Cq-4)_
-  - [ ] Figma version is **saved manually to file history** - _Add version and notes what changed_
-  - [ ] Figma version is **published to the Figma community** - _Change version number manually, it does not change automatically_
-  - [ ] **Close design task** in Github
-  - [ ] **Create dev tasks** about the component to Github kanban board (both React and Angular)
-  - [ ] **Add changes to release notes draft** in Zeroheight _- release notes is published once a month_
-  - [ ] Clean component from comments _(optional)_
-  - [ ] Add component specific **release notes** time and notes to the footer of the frame in Figma
-- [ ] Update the **design** status on the [statuses page in Zeroheight](https://www.tedi.ee/1ee8444b7/p/300e17-komponentide-staatused)
+See the full [list of tasks here](https://github.com/TEDI-Design-System/design/blob/main/.github/ISSUE_TEMPLATE/new-component.md).
+
+- [ ] Component uses **semantic TEDI variables**
+- [ ] Component uses properties - adjustable visual properties can be hidden/shown
+- [ ] Component name and location are synced with dev
+- [ ] Component has a dark theme
+- [ ] Component is responsive across device sizes
+- [ ] Component has passed the **accessibility test**
+- [ ] Component has passed **design review**
+- [ ] Component has passed **development review**
+- [ ] Component has statuses (e.g. developed, documented)
+- [ ] Component structure in Figma follows the previous structure, thumbnail and link referring to the component is added to [Table of Contents page](https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-READY-2.78.100?node-id=42478-115025&t=SxxJFB8u0q2RWU4k-4)
+- [ ] Component is published if:
+  - [ ] Comments are resolved, the underscore in front of the component name is removed
+  - [ ] Component is published in Figma
+  - [ ] Update the status on the [statuses page in Zeroheight](https://www.tedi.ee/1ee8444b7/p/300e17-komponentide-staatused)
+  - [ ] Figma version is updated manually
+  - [ ] Figma version is saved to version history
+  - [ ] Dev tasks are created
+  - [ ] Design task is closed
+
+See the [monthly release checklist here](https://github.com/TEDI-Design-System/general/issues/19)
 
 ## Documentation (Zeroheight)
+See the full [list of tasks here](https://github.com/TEDI-Design-System/design/blob/main/.github/ISSUE_TEMPLATE/new-documentation.md)
 - [ ] **Introduction page** is created - _includes instructions and examples_
-  - [ ] **Links are added** - _cross reference to Figma and both Storybooks_
+  - [ ] Links are added - _cross reference to Figma and both Storybooks_
 - [ ] **Accessibility page** is created - _includes instructions to meet accessibility requirements_
 - [ ] **Writing principles** is created _(optional)_ - _added only if the component includes text_
 - [ ] Update the **documentation** status on the [statuses page in Zeroheight](https://www.tedi.ee/1ee8444b7/p/300e17-komponentide-staatused)
@@ -62,7 +55,7 @@
 - [ ] Component is versioned correctly and ready for release if required
 - [ ] Update the **React** or **Angular** development status on the [statuses page in Zeroheight](https://www.tedi.ee/1ee8444b7/p/300e17-komponentide-staatused)
 
-## Testing
+### Testing
 - [ ] The component has been manually WCAG tested
 - [ ] The component has been manually tested with:
   - [ ] Chrome
@@ -76,6 +69,18 @@
 - [ ] The component is tested on different screen sizes
 - [ ] WCAG guidelines for the component are documented in ZeroHeight
 - [ ] Update the **WCAG** status on the [statuses page in Zeroheight](https://www.tedi.ee/1ee8444b7/p/300e17-komponentide-staatused)
+
+### Design review
+- [ ] Check the component in the other framework if it has been developed (e.g. if the Angular component is in review, also check the React component)
+- [ ] Check that all sizes and variants are shown in stories
+- [ ] Check that stories match Figma (dev may have extra stories if needed for development; these are placed at the end)
+- [ ] Check that the component is responsive
+- [ ] Check dark mode
+- [ ] Check that the stories are in Estonian
+- [ ] Check the properties: where possible, match property names with design and update the design properties
+- [ ] Check interaction states: hover, focus, active, disabled, error, loading
+- [ ] Check that Storybook links to Figma and the Figma link points to the correct component
+- [ ] Leave review feedback in the PR/issue and re-check after fixes
 
 # Community Components
 
