@@ -1,5 +1,7 @@
 # TEDI-Ready Components
 
+Accessibility target: TEDI follows EN 301 549 and, for web content, **WCAG 2.2 level AA**. See [Ligipääsetavus](https://www.tedi.ee/1ee8444b7/p/33df89-sissejuhatus/b/05a2e8) on tedi.ee.
+
 ## Design
 See the full [list of tasks here](https://github.com/TEDI-Design-System/design/blob/main/.github/ISSUE_TEMPLATE/new-component.md).
 
@@ -44,6 +46,7 @@ See the full [list of tasks here](https://github.com/TEDI-Design-System/design/b
 - [ ] CodeCov passes its threshold _(80% on the changed code, with 10% tolerance, a separate gate from the Jest one above)_
 - [ ] The component has passed **code review**
 - [ ] The component has passed **Chromatic visual review**
+- [ ] The component has passed the **automated accessibility tests** _(axe checks on the Storybook stories, run in CI)_
 - [ ] **Storybook stories** are created:
   - [ ] Cover all Figma variations
   - [ ] Include edge cases, empty/error states
@@ -56,7 +59,7 @@ See the full [list of tasks here](https://github.com/TEDI-Design-System/design/b
 - [ ] Update the **React** or **Angular** development status on the [statuses page in Zeroheight](https://www.tedi.ee/1ee8444b7/p/300e17-komponentide-staatused)
 
 ### Testing
-- [ ] The component has been manually WCAG tested
+- [ ] The component has been manually tested against **WCAG 2.2 AA**
 - [ ] The component has been manually tested with:
   - [ ] Chrome
   - [ ] Safari
@@ -91,7 +94,7 @@ When developing TEDI community components, the requirements are loose. However w
 - [ ] The component follows **BEM naming conventions** (if applicable)
 - [ ] The component implementation **matches as much as possible the Figma design**, including all defined states and interactions
 - [ ] The component supports **responsiveness** and scales across breakpoints (if applicable)
-- [ ] The component **meets WCAG AA** requirements
+- [ ] The component **meets WCAG 2.2 AA** requirements
 - [ ] The component does not introduce **runtime errors or warnings**
 - [ ] Linter passes
 - [ ] The component is **exported from its tier barrel** _(`src/community/index.ts`; Angular components are picked up through the tier's `ng-package.json` entry point)_
