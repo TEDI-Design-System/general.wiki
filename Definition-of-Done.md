@@ -51,7 +51,7 @@ See the full [list of tasks here](https://github.com/TEDI-Design-System/design/b
   - [ ] Cover all Figma variations
   - [ ] Include edge cases, empty/error states
 - [ ] Component’s **API (props, slots, events)** is documented
-- [ ] **ZeroHeight is updated** with design/development guidelines
+- [ ] **Zeroheight is updated** with design/development guidelines
 - [ ] **External dependencies** used in the component are documented in **Storybook and Zeroheight**, with rationale
 - [ ] **Semantic commit format** is used (for `semantic-release`) - see [Commit convention](https://github.com/TEDI-Design-System/general/wiki/Commit-convention)
 - [ ] External libraries **comply with [validated open source licenses](https://github.com/TEDI-Design-System/general/wiki/Definition-of-Done#validated-open-source-component-licences)**
@@ -70,7 +70,7 @@ See the full [list of tasks here](https://github.com/TEDI-Design-System/design/b
   - [ ] Android
   - [ ] iPad
 - [ ] The component is tested on different screen sizes
-- [ ] WCAG guidelines for the component are documented in ZeroHeight
+- [ ] WCAG guidelines for the component are documented in Zeroheight
 - [ ] Update the **WCAG** status on the [statuses page in Zeroheight](https://www.tedi.ee/1ee8444b7/p/300e17-komponentide-staatused)
 
 ### Design review
