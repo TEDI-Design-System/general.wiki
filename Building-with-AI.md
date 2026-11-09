@@ -29,5 +29,5 @@ Install only the skill for the framework you are using. Both are published: [ted
 
 ## See also
 
-- [Designing with AI](https://github.com/TEDI-Design-System/general/wiki/Designing-with-AI) for prototyping with Claude Design and Figma Make
+- [Designing with AI](https://github.com/TEDI-Design-System/general/wiki/Designing-with-AI) for prototyping with TEDI as a Claude design system and in Figma Make
 - [Contributor workflow](https://github.com/TEDI-Design-System/general/wiki/Contributor-workflow#ai-tooling-for-contributors) for the skills used to change TEDI itself

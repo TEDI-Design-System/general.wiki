@@ -23,7 +23,7 @@ Installation and setup live in Storybook, next to the components they document:
 | [Release process](https://github.com/TEDI-Design-System/general/wiki/Release-process) | Release cycle, versions and where to find release notes |
 | [Supported versions](https://github.com/TEDI-Design-System/general/wiki/Supported-versions) | Which React and Angular majors are supported, and for how long |
 | [Building with AI](https://github.com/TEDI-Design-System/general/wiki/Building-with-AI) | Agent skills for building UIs with TEDI in your own application, React and Angular |
-| [Designing with AI](https://github.com/TEDI-Design-System/general/wiki/Designing-with-AI) | Prototyping with Claude Design and Figma Make, React only |
+| [Designing with AI](https://github.com/TEDI-Design-System/general/wiki/Designing-with-AI) | Prototyping with TEDI as a Claude design system and in Figma Make, React only |
 | [Migration guide](https://github.com/TEDI-Design-System/general/wiki/TEDI-Design-System-Migration-Guide) | Still using TEDI from the `@tehik-ee/tedi-*` packages? Migrate to `@tedi-design-system/*` with this guide. |
 
 ---

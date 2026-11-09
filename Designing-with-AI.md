@@ -3,27 +3,46 @@ TEDI can be used as the design system behind AI design tools, so that generated 
 > **React only.** The AI design tools handle React natively and do not support Angular. Everything on this page applies to `@tedi-design-system/react`.
 
 
-**The source of truth is [`DESIGN.md`](https://github.com/TEDI-Design-System/react/blob/rc/DESIGN.md) in the React repository.** It is the machine-readable description of the design system, semantic tokens, TEDI-Ready component rules, guidance on where to look things up, and the detailed setup for both tools below. This page orients you; that file has the specifics and is kept current with the code.
+**The source of truth is [`DESIGN.md`](https://github.com/TEDI-Design-System/react/blob/rc/DESIGN.md) in the React repository.** It is the machine-readable description of the design system, semantic tokens, TEDI-Ready component rules, guidance on where to look things up, and the detailed Figma Make setup. For Claude, [TEDI-Design-System/claude-design-system](https://github.com/TEDI-Design-System/claude-design-system) has everything needed to publish and update the design system. This page orients you; those repositories have the specifics and are kept current with the code.
 
-## Claude Design
+## Claude
 
-[claude.ai/design](https://claude.ai/design) can host TEDI as a design system.
+Claude can host TEDI as a **Design System artifact**, so the designs, prototypes and slide decks it makes are built from real TEDI components. Claude Design has moved into Claude: design systems now live there as artifacts, and the standalone claude.ai/design site closes on 14 December 2026.
 
-Setup runs from the React repository, using the `/design-sync` skill in Claude Code:
+### Using it
+
+If your organisation already has a TEDI Design System artifact, pick it under **+ › Design system** in a Claude chat, or let Claude use it when it is your organisation's default. Claude Code reads it too.
+
+Each artifact has a live preview of every TEDI-Ready component in light and dark, its TypeScript prop contract, usage docs with the known gotchas, and TEDI's tokens. Designs Claude makes from it map to code your engineers can ship.
+
+### Publishing one for your organisation
+
+**Each organisation keeps its own copy.** Artifacts are shared inside an organisation, and one shared from another organisation can't be used as yours: you can't make it your default, theme it or update it.
+
+The ready-made files are in [TEDI-Design-System/claude-design-system](https://github.com/TEDI-Design-System/claude-design-system), built automatically from each React release. There is nothing to build:
 
 ```bash
-git clone https://github.com/TEDI-Design-System/react.git
-cd react
-nvm use            # Node >= 24, npm >= 11
-npm ci
+git clone --depth 1 --branch rc https://github.com/TEDI-Design-System/claude-design-system.git
+cd claude-design-system
+claude
 ```
 
-Then, in Claude Code inside the repository, run `/design-sync`. The skill builds the library and the reference Storybook, converts and grades every component, and uploads the result, there is nothing to configure by hand.
+Then ask Claude Code to "publish this TEDI design system to Claude". It follows the repository's `AGENTS.md`, and you approve each publish.
 
-Two things worth knowing before you start:
+Pick the release line your applications are on. `rc` holds the latest release candidate. `main` will hold each stable release (tagged `react-<version>`) from the first stable release after the move; until then only `rc` exists.
 
-- **Every organisation runs its own project.** Design-system projects are org-scoped, so the TEHIK-owned project cannot be shared across an organisation boundary. You create one in your own organisation and refresh it on your own schedule.
-- **Importing the design system from the repository URL does not work.** It produces token-level styling and approximated markup rather than working components, because TEDI's class names are hashed CSS Modules and there is no class contract for an importer to target. Use the sync flow above.
+**Organisation themes.** If your organisation themes TEDI in Figma, export the theme with the **TEDI Variables Exporter** plugin and give the ZIP to Claude Code when it asks. The artifact is then published in your colours, dimensions and type, light and dark. One artifact carries one theme, so publish one per brand, and keep the export: every update applies it again.
+
+### Keeping it current
+
+A React release updates claude-design-system automatically, but your artifact only changes when you ask Claude Code to "update our TEDI design system: <artifact link>" from a fresh clone. It checks whether the artifact is already current before publishing anything.
+
+The artifact is **read-only on its page**: every update replaces its files. Fix problems at the source instead, in the components and stories in the [React repository](https://github.com/TEDI-Design-System/react), or in the overview and per-component docs in claude-design-system's [`build/`](https://github.com/TEDI-Design-System/claude-design-system/tree/rc/build). They reach the artifact with the next release.
+
+### Don't
+
+- **Don't run `/design-sync`.** It uploads only to standalone Claude Design projects, the old flow.
+- **Don't import the design system from the React repository's URL.** TEDI's class names are hashed CSS Modules, so an importer reading the source produces token-level styling and approximated markup rather than working components.
 
 ## Figma Make
 
