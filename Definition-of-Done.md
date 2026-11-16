@@ -45,6 +45,7 @@ See the full [list of tasks here](https://github.com/TEDI-Design-System/design/b
 - [ ] The component has **unit tests** with at least **80% code coverage** _(the Jest `coverageThreshold` gate)_
 - [ ] CodeCov passes its threshold _(80% on the changed code, with 10% tolerance, a separate gate from the Jest one above)_
 - [ ] The component has passed **code review**
+- [ ] **The other library is checked**: when a feature is added or a bug is fixed in an existing component, the same component in the other library (React or Angular) is checked, and if it needs the same change, an issue is created there and linked in the PR
 - [ ] The component has passed **Chromatic visual review**
 - [ ] The component has passed the **automated accessibility tests** _(axe checks on the Storybook stories, run in CI)_
 - [ ] **Storybook stories** are created:
