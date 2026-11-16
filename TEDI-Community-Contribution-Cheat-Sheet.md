@@ -1,10 +1,6 @@
-# TEDI kogukonnapäeva töötuba
+# TEDI Community Contribution Cheat Sheet
 
-Kõik, mida töötoa ajal vaja läheb, kasutamise järjekorras.
-
-## Tänane töökirje
-
-Issue: Angular [**#868**](https://github.com/TEDI-Design-System/angular/issues/868), React [**#1093**](https://github.com/TEDI-Design-System/react/issues/1093)
+## Branching ja Committing
 
 | | Muster | Näide (Angular) |
 |---|---|---|
@@ -17,8 +13,6 @@ Asenda `<komponendi-nimi>` oma komponendi nimega ja `<issue>` oma teegi issue nu
 
 1. **Oma projekti koodist.** Võta komponent projektist, millega töötad.
 2. **Oma projekti Figmast.** Agent loeb disaini Figma MCP kaudu. Vajad Figma Dev- või Full-kohta.
-
-Vali midagi väikest. Komponent jõuab avalikku pull requesti, seega vali selline, mida tohid avaldada.
 
 ## 1. Fork ja GitHub Pages
 
@@ -54,14 +48,6 @@ Skill `contributing` tuleb repoga kaasa (`.agents/skills/contributing/`). Lisase
 | Cursor | Agent-vestluses `/contributing` |
 | Codex | `$contributing` |
 | Gemini CLI | küsi nime järgi |
-
-AI subscriptionit pole? Anna märku, jagame Claude API võtme. Claude Code'i paigaldus:
-
-```bash
-curl -fsSL https://claude.ai/install.sh | bash
-export ANTHROPIC_API_KEY=<võti>
-claude
-```
 
 ## 4. MCP serverid
 
