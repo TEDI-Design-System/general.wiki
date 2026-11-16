@@ -1,5 +1,3 @@
-# TEDI Community Contribution Cheat Sheet
-
 ## Branching ja Committing
 
 | | Muster | Näide (Angular) |
