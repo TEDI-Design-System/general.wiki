@@ -64,5 +64,5 @@ Two rules hold whatever the stack: never rebuild something TEDI already provides
 
 ## See also
 
-- [Building with AI](https://github.com/TEDI-Design-System/general/wiki/Building-with-AI) for the agent skills that build UIs with TEDI in your own application, React and Angular both
+- [Building with AI](https://github.com/TEDI-Design-System/general/wiki/Building-with-AI) for the agent skills that build UIs with TEDI in your own application, React, Angular and Vue
 - [Contributor workflow](https://github.com/TEDI-Design-System/general/wiki/Contributor-workflow#ai-tooling-for-contributors) for the skills used to change TEDI itself
