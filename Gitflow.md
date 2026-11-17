@@ -45,7 +45,7 @@ git checkout -b feat/123-some-new-component
 
 ### Test environments
 
-Branches are deployed to Storybook so changes can be reviewed before release. Start from [storybook.tedi.ee](https://storybook.tedi.ee/), pick React or Angular, then choose the branch you want to look at.
+Branches are deployed to Storybook so changes can be reviewed before release. Start from [storybook.tedi.ee](https://storybook.tedi.ee/), pick React, Angular or Vue, then choose the branch you want to look at.
 
 The direct URL is `https://storybook.tedi.ee/<framework>/<branch>/` if you already know both, for example [storybook.tedi.ee/react/rc](https://storybook.tedi.ee/react/rc/).
 

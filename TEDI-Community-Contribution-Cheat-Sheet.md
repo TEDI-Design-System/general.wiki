@@ -14,24 +14,24 @@ Asenda `<komponendi-nimi>` oma komponendi nimega ja `<issue>` oma teegi issue nu
 
 ## 1. Fork ja GitHub Pages
 
-Repositooriumid: [Angular](https://github.com/TEDI-Design-System/angular) · [React](https://github.com/TEDI-Design-System/react)
+Repositooriumid: [Angular](https://github.com/TEDI-Design-System/angular) · [React](https://github.com/TEDI-Design-System/react) · [Vue](https://github.com/TEDI-Design-System/vue)
 
 1. Klõpsa **Fork** ja **eemalda linnuke** valikult **Copy the `rc` branch only**.
 2. Forgis **Settings → Pages**: **Source** = **GitHub Actions**.
 3. Vahekaart **Actions**: **I understand my workflows, go ahead and enable them**.
 4. **Settings → Environments**: loo või ava `github-pages`, „Deployment branches and tags“ = **No restriction**.
 
-Iga haru, mille forki üles lükkad, ilmub aadressile `https://<kasutaja>.github.io/<angular|react>/<haru>/`.
+Iga haru, mille forki üles lükkad, ilmub aadressile `https://<kasutaja>.github.io/<angular|react|vue>/<haru>/`.
 
 ## 2. Klooni ja käivita
 
 Vaja on Node.js 24 ja npm 11 või uuemat (`node -v`, `npm -v`). Node'i saad [nodejs.org](https://nodejs.org/) lehelt. Kui kasutad nvm-i, käivita repositooriumi kaustas `nvm install`.
 
 ```bash
-git clone https://github.com/<kasutaja>/<angular|react>.git
-cd <angular|react>
+git clone https://github.com/<kasutaja>/<angular|react|vue>.git
+cd <angular|react|vue>
 npm install
-npm start          # Storybook: Angular 6006, React 4400
+npm start          # Storybook: Angular 6006, React 4400, Vue 4500
 git switch -c feat/<issue>-<komponendi-nimi>
 ```
 
@@ -93,9 +93,9 @@ git push -u origin feat/<issue>-<komponendi-nimi>
 ```
 
 1. Forgi vahekaardil **Actions** jookseb **Continuous Deployment** (mõni minut).
-2. Kui see on valmis, ava oma Storybook aadressil `https://<kasutaja>.github.io/<angular|react>/<haru>/` ja kontrolli, et see avaneb ja sinu komponent on seal olemas (Community all). Kui ei ole, vaata [Tõrkeotsingut](#tõrkeotsing).
-3. Ava pull request: forgis **Contribute → Open pull request**, base repository `TEDI-Design-System/<angular|react>`, base `rc`. Draft sobib.
-   CLI-ga: `gh pr create --repo TEDI-Design-System/<angular|react> --base rc --draft --fill`
+2. Kui see on valmis, ava oma Storybook aadressil `https://<kasutaja>.github.io/<angular|react|vue>/<haru>/` ja kontrolli, et see avaneb ja sinu komponent on seal olemas (Community all). Kui ei ole, vaata [Tõrkeotsingut](#tõrkeotsing).
+3. Ava pull request: forgis **Contribute → Open pull request**, base repository `TEDI-Design-System/<angular|react|vue>`, base `rc`. Draft sobib.
+   CLI-ga: `gh pr create --repo TEDI-Design-System/<angular|react|vue> --base rc --draft --fill`
 4. Lisa PR-i kirjeldusse oma Storybooki link.
 
 ## Tõrkeotsing

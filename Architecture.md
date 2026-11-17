@@ -6,24 +6,25 @@ TEDI Figma is the source of truth for design. It is implemented as component lib
 
 ## Libraries and repositories
 
-TEDI is split across three repositories, each publishing its own npm package.
+TEDI is split across four repositories, each publishing its own npm package.
 
 | Repository | Package | Contains | Storybook |
 | --- | --- | --- | --- |
-| [core](https://github.com/TEDI-Design-System/core) | `@tedi-design-system/core` | SCSS variables, design tokens, mixins, typography, fonts, icons and utility classes shared by both frameworks | none |
+| [core](https://github.com/TEDI-Design-System/core) | `@tedi-design-system/core` | SCSS variables, design tokens, mixins, typography, fonts, icons and utility classes shared by all frameworks | none |
 | [react](https://github.com/TEDI-Design-System/react) | `@tedi-design-system/react` | React implementation of the design system | [React Storybook](https://storybook.tedi.ee/react) |
 | [angular](https://github.com/TEDI-Design-System/angular) | `@tedi-design-system/angular` | Angular implementation of the design system | [Angular Storybook](https://storybook.tedi.ee/angular) |
+| [vue](https://github.com/TEDI-Design-System/vue) | `@tedi-design-system/vue` | Vue implementation of the design system | [Vue Storybook](https://storybook.tedi.ee/vue) |
 
-`core` is a dependency of both component libraries, so consumers install only the library for their framework and `core` comes with it. Contributors work in `core` when changing variables, tokens or shared styles, a change there affects both frameworks.
+`core` is a dependency of every component library, so consumers install only the library for their framework and `core` comes with it. Contributors work in `core` when changing variables, tokens or shared styles, a change there affects all frameworks.
 
 ## Component tiers
 
-Both component libraries contain two tiers of components: **TEDI-READY** and **Community**. The tier determines who maintains the component and which quality bar it has to meet. It is independent of the framework, each library has both tiers.
+Every component library contains two tiers of components: **TEDI-READY** and **Community**. The tier determines who maintains the component and which quality bar it has to meet. It is independent of the framework, each library has both tiers.
 
-| Tier | Source | React entry point | Angular entry point |
-| --- | --- | --- | --- |
-| **TEDI-READY** | `src/tedi/` | `@tedi-design-system/react/tedi` | `@tedi-design-system/angular/tedi` |
-| **Community** | `src/community/` | `@tedi-design-system/react/community` | `@tedi-design-system/angular/community` |
+| Tier | Source | React entry point | Angular entry point | Vue entry point |
+| --- | --- | --- | --- | --- |
+| **TEDI-READY** | `src/tedi/` | `@tedi-design-system/react/tedi` | `@tedi-design-system/angular/tedi` | `@tedi-design-system/vue/tedi` |
+| **Community** | `src/community/` | `@tedi-design-system/react/community` | `@tedi-design-system/angular/community` | `@tedi-design-system/vue/community` |
 
 Each tier is published as its own entry point, so an application can import from one tier or both:
 
@@ -34,11 +35,11 @@ import { Card } from "@tedi-design-system/react/community";
 
 ## Repository structure
 
-Both component libraries follow the same layout: the two tiers live side by side under `src/`,
+All component libraries follow the same layout: the two tiers live side by side under `src/`,
 each with its own barrel file that becomes the published entry point.
 
 ```
-<library>/                         react/ or angular/
+<library>/                         react/, angular/ or vue/
  ├── src/
  │   ├── tedi/                     → @tedi-design-system/<library>/tedi
  │   │   ├── components/
@@ -66,8 +67,12 @@ On top of that shared shape, each framework adds what it needs:
   an `ng-package.json` in each tier. These are ng-packagr secondary entry points, which is how
   the two subpaths are produced. Storybook documentation, global styles and dev tooling are
   shared across tiers in `src/docs/`, `src/styles/` and `src/dev-tools/`.
+- **Vue** writes components as single-file components (`TediName.vue`) with their global BEM
+  stylesheet (`name.scss`) next to them, imported by the component. The global stylesheet lives in
+  `src/tedi/styles/`, Storybook documentation in `src/docs/`, and both entry points are declared as
+  subpath `exports` in `package.json`, produced by a Vite library build.
 
-`core` has no tier split, since everything in it is shared by both frameworks:
+`core` has no tier split, since everything in it is shared by all frameworks:
 
 ```
 core/

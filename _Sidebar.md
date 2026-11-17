@@ -4,6 +4,7 @@
 
 - [Getting started (React)](https://storybook.tedi.ee/react/main/?path=/docs/documentation-get-started--get-started)
 - [Getting started (Angular)](https://storybook.tedi.ee/angular/main/?path=/docs/documentation-get-started--get-started)
+- [Getting started (Vue)](https://storybook.tedi.ee/vue/main/?path=/docs/documentation-get-started--get-started)
 - [Supported versions](https://github.com/TEDI-Design-System/general/wiki/Supported-versions)
 - [Building with AI](https://github.com/TEDI-Design-System/general/wiki/Building-with-AI)
 - [Designing with AI](https://github.com/TEDI-Design-System/general/wiki/Designing-with-AI)
