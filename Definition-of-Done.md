@@ -29,7 +29,7 @@ See the [monthly release checklist here](https://github.com/TEDI-Design-System/g
 ## Documentation (Zeroheight)
 See the full [list of tasks here](https://github.com/TEDI-Design-System/design/blob/main/.github/ISSUE_TEMPLATE/new-documentation.md)
 - [ ] **Introduction page** is created - _includes instructions and examples_
-  - [ ] Links are added - _cross reference to Figma and both Storybooks_
+  - [ ] Links are added - _cross reference to Figma and all Storybooks_
 - [ ] **Accessibility page** is created - _includes instructions to meet accessibility requirements_
 - [ ] **Writing principles** is created _(optional)_ - _added only if the component includes text_
 - [ ] Update the **documentation** status on the [statuses page in Zeroheight](https://www.tedi.ee/1ee8444b7/p/300e17-komponentide-staatused)
@@ -42,8 +42,8 @@ See the full [list of tasks here](https://github.com/TEDI-Design-System/design/b
 - [ ] The component does not introduce **runtime errors or warnings**
 - [ ] Linter passes
 - [ ] The component is **exported from its tier barrel** _(`src/tedi/index.ts`; Angular components are picked up through the tier's `ng-package.json` entry point)_
-- [ ] The component has **unit tests** with at least **80% code coverage** _(the Jest `coverageThreshold` gate)_
-- [ ] CodeCov passes its threshold _(80% on the changed code, with 10% tolerance, a separate gate from the Jest one above)_
+- [ ] The component has **unit tests** with at least **80% code coverage** _(the coverage threshold of the library's test runner: Jest in React and Angular, Vitest in Vue)_
+- [ ] CodeCov passes its threshold _(80% on the changed code, with 10% tolerance, a separate gate from the test runner one above)_
 - [ ] The component has passed **code review**
 - [ ] **The other TEDI libraries are checked**: when a feature is added or a bug is fixed in an existing component, the same component in every other TEDI library is checked, and if it needs the same change, an issue is created there and linked in the PR
 - [ ] The component has passed **Chromatic visual review**
@@ -57,7 +57,7 @@ See the full [list of tasks here](https://github.com/TEDI-Design-System/design/b
 - [ ] **Semantic commit format** is used (for `semantic-release`) - see [Commit convention](https://github.com/TEDI-Design-System/general/wiki/Commit-convention)
 - [ ] External libraries **comply with [validated open source licenses](https://github.com/TEDI-Design-System/general/wiki/Definition-of-Done#validated-open-source-component-licences)**
 - [ ] Component is versioned correctly and ready for release if required
-- [ ] Update the **React** or **Angular** development status on the [statuses page in Zeroheight](https://www.tedi.ee/1ee8444b7/p/300e17-komponentide-staatused)
+- [ ] Update the **React**, **Angular** or **Vue** development status on the [statuses page in Zeroheight](https://www.tedi.ee/1ee8444b7/p/300e17-komponentide-staatused)
 
 ### Testing
 - [ ] The component has been manually tested against **WCAG 2.2 AA**
@@ -75,7 +75,7 @@ See the full [list of tasks here](https://github.com/TEDI-Design-System/design/b
 - [ ] Update the **WCAG** status on the [statuses page in Zeroheight](https://www.tedi.ee/1ee8444b7/p/300e17-komponentide-staatused)
 
 ### Design review
-- [ ] Check the component in the other framework if it has been developed (e.g. if the Angular component is in review, also check the React component)
+- [ ] Check the component in the other frameworks where it has been developed (e.g. if the Angular component is in review, also check the React and Vue components)
 - [ ] Check that all sizes and variants are shown in stories
 - [ ] Check that stories match Figma (dev may have extra stories if needed for development; these are placed at the end)
 - [ ] Check that the component is responsive
