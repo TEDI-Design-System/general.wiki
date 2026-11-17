@@ -1,6 +1,6 @@
 TEDI can be used as the design system behind AI design tools, so that generated prototypes are built from real TEDI components rather than approximations that have to be rebuilt by hand.
 
-> **React only.** The AI design tools handle React natively and do not support Angular. Everything on this page applies to `@tedi-design-system/react`.
+> **React only.** The AI design tools handle React natively and do not support Angular or Vue. Everything on this page applies to `@tedi-design-system/react`.
 
 
 **The source of truth is [`DESIGN.md`](https://github.com/TEDI-Design-System/react/blob/rc/DESIGN.md) in the React repository.** It is the machine-readable description of the design system, semantic tokens, TEDI-Ready component rules, guidance on where to look things up, and the detailed Figma Make setup. For Claude, [TEDI-Design-System/claude-design-system](https://github.com/TEDI-Design-System/claude-design-system) has everything needed to publish and update the design system. This page orients you; those repositories have the specifics and are kept current with the code.
